@@ -1,16 +1,15 @@
 [Home](./Home)
 <details>
-<summary>Administration</summary>
+<summary>User Manual</summary>
 
-* [[Configuration|Admin-Config]]
-* [[Managing User Account and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[Global Properties|Admin-Global-Properties]]
-* [[Relationships|Admin-Relationships]]
-* [[Managing Persons|Admin-Managing-Persons]]
-* [[Managing Apps|Admin-Managing-Apps]]
-* [[Managing Locations|Admin-Managing-Locations]]
-* [[Managing Countries|Admin-Managing-Countries]]
-* [[Metadata Sharing|Admin-Metadata-Sharing]]
+* [[Application workflow|UserMan-Application-Workflow]]
+* [[Login/Logout|UserMan-Login-Logout]]
+* [[Homepage|UserMan-Homepage]]
+* [[Identify participant|UserMan-Identify-Participant]]
+* [[Register participant|UserMan-Register-Participant]]
+* [[Match participant|UserMan-Match-Participant]]
+* [[Record visit purpose|UserMan-Record_Visit-Purpose]]
+* [[Report issues|UserMan-Report-Issues]]
 </details>
 
 <details>
