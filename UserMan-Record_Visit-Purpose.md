@@ -3,7 +3,6 @@
 After selecting a matching participant or creating a new participant you can record a visit purpose. At the top of the page, you will see the details of the participant which makes it possible to check at any time if you are having the correct participant in front of you. Below the details you can either record a dosing visit purpose, indicating the participant is receiving a dose of the vaccine, or you can record any other visit, indicating the visit has happened for any other reason.
 
 [[/uploads/RecordVisitPurpose-1.png]]
-<img src= “/uploads/RecordVisitPurpose-2.png" alt="drawing" width="200"/>
 
 ## Record dosing visit
 
