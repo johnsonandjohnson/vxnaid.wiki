@@ -20,7 +20,9 @@ To record the lot number, form the vaccine vial or syringe, manually enter the v
 
 On submitting the vial code, a check is done if the current time is inside or outside the time window. If it is outside the time window a confirmation message is shown to make sure you agree with giving the dose outside the time window. On confirmation you will see a message window indicating the dosing visit has been recorded successfully and the next visit for this regimen, if applicable. If the current time is within the time window, the success message is shown immediately. After closing the success message, you will be redirected to the homepage. 
 
-[[/uploads/RecordVisitPurpose-5.png]]   [[/uploads/RecordVisitPurpose-6.png] fig.dim = c(8, 6)]
+[[/uploads/RecordVisitPurpose-5.png]]   <img src=[[/uploads/RecordVisitPurpose-6.png]]width="200" />
+
+
 
 ## Record Other Visit Purpose
 
