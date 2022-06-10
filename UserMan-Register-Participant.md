@@ -12,12 +12,12 @@ After skipping or capturing the photo, you will be able to enter the details of 
 
 Other details to fill:
 
-•	Gender: Male - Female – Other (mandatory)
-•	Year of birth: Between 1900 and the current year (mandatory)
-•	Mobile phone:  International code + participant mobile phone (can be mandatory depending on the backend configuration)
-•	Home location: Depending on the country different data can be requested (mandatory)
-•	Vaccine: Choose between the pre-defined vaccines (mandatory)
-•	Language: Choose between the defined languages (mandatory if messaging is present in a campaign)
+*	Gender: Male - Female – Other (mandatory)
+*	Year of birth: Between 1900 and the current year (mandatory)
+*	Mobile phone:  International code + participant mobile phone (can be mandatory depending on the backend configuration)
+*	Home location: Depending on the country different data can be requested (mandatory)
+*	Vaccine: Choose between the pre-defined vaccines (mandatory)
+*	Language: Choose between the defined languages (mandatory if messaging is present in a campaign)
 
 [[/uploads/RegisterPart-2.png]]
 
