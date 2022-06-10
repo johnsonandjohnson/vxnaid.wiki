@@ -1,3 +1,5 @@
+#Application workflow#
+
 The Tablet application workflow is straight forward.
  *   I.	Login with your credentials received from your administrator	
  *  II.	Identify your participant:
