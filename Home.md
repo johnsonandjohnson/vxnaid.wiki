@@ -3,6 +3,7 @@ Vxnaid is a digital platform developed by Johnson & Johnson Global Public Health
 
 ## **Pillar 1**
 An identification component to ensure vaccinees are correctly identified at each clinic visit. The basis for vaccination can range from a simple manual entry of a unique identifier, QR or barcode scanning from a national ID card or vaccination card, or biometrics based on iris scanning or a combination of the aforementioned options.
+
 [[/uploads/Intro-1.png]]
 
 ## **Pillar 2**
