@@ -1,9 +1,9 @@
 The Tablet application workflow is straight forward.
  *   I.	Login with your credentials received from your administrator	
  *  II.	Identify your participant:
- **       a.	Via a unique ID
- **       b.	Via an iris scan
- **       c.	Via a phone number
+    *	Via a unique ID
+    *   Via an iris scan
+    *  Via a phone number
  *   III.	Select the correct participant or register a new participant
  *   IV.	Confirm visit (dosing or other)
 
