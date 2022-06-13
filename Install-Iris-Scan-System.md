@@ -80,6 +80,15 @@ The following steps describe how to obtain, configure and start NServer applicat
     3.	Activate the NServer licenses by executing activation shell script file with start argument:
         1.	Note that the following script will access _pserver.neurotechnology.com_ host using both TCP and UDP protocols on port 80. This **must** be possible. If needed, configure any firewall accordingly.
         2.	_Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/Activation/run_pgd.sh start_
+    4.	Configure environment variables in the host system for the NServer. NServer uses native libraries for their APIs to work. Set the library path, host name and ports as showed below. The default admin port is “24932” and the default Client port “25452”. You can use any port but it must be ensured that they are open for the OpenMRS backend system.
+        1.	We advise to modify _/etc/profile_ file and add the variables at the end. <br>
+        2.	Example file content:
+_        export 
+        LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/Neurotec_Biometric_10_0_SDK/Lib/Linux_x86_64
+        export  NSERVER_ADMIN_PORT=24932
+        export  NSERVER_CLIENT_PORT=25452
+        export  NSERVER_HOST_URL=myHost_
+
 
 
 
