@@ -61,3 +61,11 @@ The result should be a list of all images in your local Docker, expected result 
 | ---------------       | --------- | ----------------- | ----------------- | --------- |
 |openmrscfldistrovmp    |	1.1.6   |	3d70715b03e6    |	41 minutes ago  |	816MB   |
 
+### Environment configuration using.env
+
+The .env file contains configuration specific for each environment. The following table explains each property in detail. Once the system has started the file can be deleted.
+
+|Property Name           | Example value     |	Description       |
+| ----------------       | ----------------- | ------------------ | 
+|INITIAL_STARTUP    |	False   |	Configures whether the next startup is the Initial Startup.   |	
+|TOMCAT_PORT    |	80   |	The HTTP port of the Docker host machine which is going to be used by the application.  |	
