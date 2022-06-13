@@ -137,5 +137,9 @@ The following steps describe how to obtain, configure and start NServer applicat
                     
                     # Additional licensing components that are needed for extraction related operations. If specified more than one, components should be separated by semicolon (for ex. Biometrics.VoiceSegmentation,Biometrics.VoiceExtraction)
                     #Licensing.AdditionalComponents =
+    6.	Start the NServer in the background using the following shell script:
+        _Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/NServer/run_Nserver.ODBC.sh &_
+    7.	Verify the startup by checking the log file: 
+       _ Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/NServer/NServer.log_
 
 
