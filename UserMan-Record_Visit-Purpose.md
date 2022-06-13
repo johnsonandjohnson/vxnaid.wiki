@@ -22,7 +22,7 @@ On submitting the vial code, a check is done if the current time is inside or ou
 
 [[/uploads/RecordVisitPurpose-5.png]]   [[/uploads/RecordVisitPurpose-6.png]] 
 
-
+<img src= "/wiki/uploads/RecordVisitPurpose-5.png" alt="drawing" width="200"/>  <img src= "/wiki/uploads/RecordVisitPurpose-6.png" alt="drawing" width="200"/>
 
 ## Record Other Visit Purpose
 
