@@ -22,3 +22,8 @@ The installation requires:
 Before the installation of Connect for Life backend application can happen, you need to obtain the VMP package. You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources.
 
 ### Building package
+
+Building package requires Docker Engine and Docker Compose to be installed.
+1.	Download the _cfl-openmrs/VMP_ GIT project from the publicly available Connect for Life repository.
+2.	Check the included _cfl/README.md_ file and follow instructions from the Production section.
+
