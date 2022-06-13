@@ -73,8 +73,8 @@ The following steps describe how to obtain, configure and start NServer applicat
     1.	Upload the NServer and IrisMatcher licenses to the server, save them in known and safe path.
         1.	Example location: /opt/Neurotec_Biometric/Licenses
     2.	Create or modify pgd.conf file with NServer configuration. The mode has to be set to server. All license files have to be configured in the file.
-        1.	Example file content:
-            Mode = server
+        1.	Example file content: <br>
+            Mode = server <br>
             LicenseFile = /opt/Neurotec_Biometric/Licenses/MyCompany_IrisMatcher.lic
             LicenseFile = /opt/Neurotec_Biometric/Licenses/NServer.lic
     3.	Activate the NServer licenses by executing activation shell script file with start argument:
