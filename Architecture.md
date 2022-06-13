@@ -1,5 +1,16 @@
 # Architecture
 
+## Introduction
+
+The J&J Vaccine Monitoring Platform (VMP) application is a stand-alone application build by J&J which functions as an independent platform for the identification of patients and the logging of vaccine administrations and follow-ups via calls, sms and WhatsApp messages and can be used and managed by external parties.
+
+The main components of the application are:
+*	Android tablet application for operator
+*	Backend OpenMRS system for management of trial arms and event scheduling
+*	Intermediate API layer
+*	Iris scan system, based on Neurotechnology VeriEye
+
+
 ## Components
 
 | Component        | Description|
