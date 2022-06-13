@@ -23,11 +23,13 @@ This page consists of the following sections:
 [[/uploads/Configuration-5.png]]
 
 **Manufacturers** - Vaccine manufacturers. A regular expression may be defined for the vial barcode format. If a scanned vial barcode matches this regular expression, this manufacturer will be preselected in the app. 
+
 To add a new manufacturer, select the “+” icon. To erase one of the manufacturers, select “-” icon.
 
 [[/uploads/Configuration-6.png]]
 
 **Regimen** - Dosing regimens that participants can follow. The expected manufacturer for each dose should be listed. All regimens must be configured on the [Manage Vaccination Schedule](/wiki/Vaccination-Schedule.md) page. 
+
 **Note:** The regimens that are already in use cannot be removed from the list. 
 
 [[/uploads/Configuration-7.png]]
