@@ -18,7 +18,7 @@ The NServer requires activation of NServer and IrisMatcher licenses.
 
   * <span style="color: blue;"> GRANT INSERT, DELETE, UPDATE, SELECT, DROP, CREATE ON </span> <span style="color: red;">schema</span> <span style="color: blue;"> TO </span> <span style="color: red;"> db_user @ localhost </span> <span style="color: blue;"> IDENTIFIED BY </span> <span style="color: red;"> 'password' </span>
 
-```js
+```sql
 GRANT INSERT, DELETE, UPDATE, SELECT, DROP, CREATE 	ON <schema>.* TO <db_user>@localhost IDENTIFIED BY '<password>'; 
 ``` 
 
