@@ -18,7 +18,7 @@ This page consists of the following sections:
 
 [[/uploads/Configuration-4.png]]
 
-**Operator Session Timeout ** - Duration for which an operator session is active. After this time, the operator is requested to log in again. 
+**Operator Session Timeout** - Duration for which an operator session is active. After this time, the operator is requested to log in again. 
 
 [[/uploads/Configuration-5.png]]
 
