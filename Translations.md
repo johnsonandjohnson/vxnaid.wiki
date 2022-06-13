@@ -2,7 +2,7 @@
 
 To access the “Manage Translations” page, you need to select the “Configure Metadata” and click the “Manage Translations” link in the “VMP” section. 
 
-**Note:** This page only applies to the operator app, not the CFL portal. 
+**Note: ** This page only applies to the operator app, not the CFL portal. 
 
 [[/uploads/Translations-1.png]]
 
@@ -28,7 +28,7 @@ When the provided file is accepted and ready to be uploaded, a success message w
 
 When you click the  “Upload file” button, the confirmation popup will appear. Select “no” to cancel. Select “yes” to proceed. 
 
-**Note:** The file provided will overwrite already existing data. Make sure that the file you are uploading is correct. 
+**Note: ** The file provided will overwrite already existing data. Make sure that the file you are uploading is correct. 
 
 [[/uploads/Translations-6.png]]
 
@@ -64,7 +64,7 @@ Once clicked, the “Add language” popup will be displayed. Select a new langu
 
 Once the language is added, a new column will appear in the table.
 
-**Note:** When a phrase does not have a translation, it will be inherited from the default language. 
+**Note: ** When a phrase does not have a translation, it will be inherited from the default language. 
 
 [[/uploads/Translations-12.png]]
 
