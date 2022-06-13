@@ -84,8 +84,8 @@ The following steps describe how to obtain, configure and start NServer applicat
         1.	We advise to modify _/etc/profile_ file and add the variables at the end. <br>
         2.	Example file content: <br>
 _       export <br>
-        LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/Neurotec_Biometric_10_0_SDK/Lib/Linux_x86_64 <br>
-        export  NSERVER_ADMIN_PORT=24932 <br>
+__        LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/Neurotec_Biometric_10_0_SDK/Lib/Linux_x86_64 <br>
+__        export  NSERVER_ADMIN_PORT=24932 <br>
         export  NSERVER_CLIENT_PORT=25452 <br>
         export  NSERVER_HOST_URL=myHost <br>_
 
