@@ -23,7 +23,8 @@ ON <schema>.* TO <db_user>@localhost IDENTIFIED BY '<password>';
 
 Create the user table within the new schema
 
-    1. Create table
+*Create table
+
     ```sql
 CREATE TABLE usertbl
   (
