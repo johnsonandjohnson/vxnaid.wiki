@@ -75,7 +75,7 @@ The following steps describe how to obtain, configure and start NServer applicat
     2.	Create or modify pgd.conf file with NServer configuration. The mode has to be set to server. All license files have to be configured in the file.
         1.	Example file content: <br>
             Mode = server <br>
-            LicenseFile = /opt/Neurotec_Biometric/Licenses/MyCompany_IrisMatcher.lic
+            LicenseFile = /opt/Neurotec_Biometric/Licenses/MyCompany_IrisMatcher.lic <br>
             LicenseFile = /opt/Neurotec_Biometric/Licenses/NServer.lic
     3.	Activate the NServer licenses by executing activation shell script file with start argument:
         1.	Note that the following script will access pserver.neurotechnology.com host using both TCP and UDP protocols on port 80. This must be possible. If needed, configure any firewall accordingly.
