@@ -4,8 +4,9 @@
 
 | Component        | Mobile Application for Operator                                                                   |
 | ---------------  | ------------------------------------------------------------------------------------------------- |
-
 | Description      | Operator controls a mobile application on a tablet to identify and register a patient, verify eligibility for a dose and store these interactions in a central database.|
+
+
 | Screens          | 
 *	Login
 *	Select location
