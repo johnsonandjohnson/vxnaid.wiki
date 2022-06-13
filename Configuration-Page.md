@@ -27,7 +27,7 @@ To add a new manufacturer, select the “+” icon. To erase one of the manufact
 
 [[/uploads/Configuration-6.png]]
 
-**Regimen** - Dosing regimens that participants can follow. The expected manufacturer for each dose should be listed. All regimens must be configured on the * [Manage Vaccination Schedule](#Manage-Vaccination-Schedule) page. 
+**Regimen** - Dosing regimens that participants can follow. The expected manufacturer for each dose should be listed. All regimens must be configured on the * [Manage Vaccination Schedule](#Vaccination-Schedule) page. 
 **Note:** The regimens that are already in use cannot be removed from the list. 
 
 
