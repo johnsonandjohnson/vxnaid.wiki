@@ -67,12 +67,14 @@ As each country has a different way of handling the address data, this section i
 The “Field type” dropdown contains 2 options: “Master Address Data” and “Free Text”.
 
 *	Master Address Data: This type is linked with the data from [Manage Address Data](/wiki/Address-Metadata.md) and it represents a dropdown. The admin can select a maximum of 4 “Master Address Data” dropdowns.
-**	The first occurring type will be linked to "Hierarchy level 2"
-**	The second occurring type will be linked to "Hierarchy level 3"
-**	The third occurring type will be linked to "Hierarchy level 4"
-**	The fourth occurring type will be linked to "Hierarchy level 5”
+
+* * 	The first occurring type will be linked to "Hierarchy level 2"
+* * 	The second occurring type will be linked to "Hierarchy level 3"
+* * 	The third occurring type will be linked to "Hierarchy level 4"
+* * 	The fourth occurring type will be linked to "Hierarchy level 5”
+
 *	Free Text: This type represents a free text field. The admin can select a maximum of 2 “Free Text” dropdowns.
-*	
+
 The “Display name” field represents the label which will be shown in the app for each field. The display name for field type “Master Address Data” will be like Country, City, Postal Code. For the field type “Free Text”, the display name will be like Street Name, Street Number.
 
 Once you are finished with editing, click the “Save” button at the bottom of the page or click “Return” to leave the page without saving. 
