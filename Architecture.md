@@ -4,10 +4,10 @@
 
 | Component        | Mobile Application for Operator                                                                   |
 | ---------------  | ------------------------------------------------------------------------------------------------- |
-| Description      | Operator controls a mobile application on a tablet to identify and register a patient, verify eligibility for a dose and store these interactions in a central database.                                    |
+| Description      | Operator controls a mobile application on a tablet to identify and register a patient, verify eligibility for a dose and store these interactions in a central database.                                                               |
 | Screens          | 
-|                  |    *	Login
-|                  | *	Select location
+*	Login
+*	Select location
 *	Start workflow
 *	Scan card with QR code, representing his unique ID
 *	Scan patient iris (left and right eye)
