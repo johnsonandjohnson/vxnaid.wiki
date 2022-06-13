@@ -40,3 +40,9 @@ Following application restarts can be performed using regular Docker commands.
 Updating application requires loading a new version of Docker image.
 
 All commands must be executed from the root directory of the distribution package:
+
+_<root-directory>/
+├── .env
+├── docker-compose.run.yml
+└── openmrscfldistrovmp_X.Y.Z.tar.gz_
+
