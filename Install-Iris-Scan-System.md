@@ -64,16 +64,21 @@ CREATE INDEX index_dbid
 The following steps describe how to obtain, configure and start NServer application on a destination server. The destination server must run any 64-bit Linux distribution.
 
 1.	Download the Neurotechnology licensed SDK and upload to the server where you want to install Iris NServer.
+
 2.	Extract the SDK ZIP file “Neurotec_Biometric_10_0_SDK_2018-01-23.zip” in the server.
     1.	Suggested extraction location: /opt/Neurotec_Biometric
+    
 3.	Internet License Setup
     1.	Upload the NServer and IrisMatcher licenses to the server, save them in known and safe path.
         1.	Example location: /opt/Neurotec_Biometric/Licenses
+        
     2.	Create or modify pgd.conf file with NServer configuration. The mode has to be set to server. All license files have to be configured in the file.
         1.	Example file content:
+        
             Mode = server
             LicenseFile = /opt/Neurotec_Biometric/Licenses/MyCompany_IrisMatcher.lic
-    LicenseFile = /opt/Neurotec_Biometric/Licenses/NServer.lic
+            LicenseFile = /opt/Neurotec_Biometric/Licenses/NServer.lic
+
     3.	Activate the NServer licenses by executing activation shell script file with start argument:
         1.	Note that the following script will access pserver.neurotechnology.com host using both TCP and UDP protocols on port 80. This must be possible. If needed, configure any firewall accordingly.
         2.	Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/Activation/run_pgd.sh start
