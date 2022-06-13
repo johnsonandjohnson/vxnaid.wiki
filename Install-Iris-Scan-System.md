@@ -90,8 +90,7 @@ The following steps describe how to obtain, configure and start NServer applicat
         export  NSERVER_HOST_URL=myHost <br>_
     5.	Configure database connection between NServer and its database. Use the  _Nserver.ODBC_Sample.conf_ file to create _Nserver.conf_ file, both files should be in _Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/NServer_.
         1.	_The Nserver.ODBC_Sample.conf_ file snippet with explanation:
-                ```sql
-                
+
                     # Address and port for client connections which NServer will bind on its host machine
                     addressServer.ClientListenAddr = 0.0.0.0
                     portServer.ClientListenPort = 8080
@@ -138,5 +137,5 @@ The following steps describe how to obtain, configure and start NServer applicat
                     
                     # Additional licensing components that are needed for extraction related operations. If specified more than one, components should be separated by semicolon (for ex. Biometrics.VoiceSegmentation,Biometrics.VoiceExtraction)
                     #Licensing.AdditionalComponents =
-                ``` 
+
 
