@@ -6,11 +6,7 @@
 | ---------------  | ------------------------------------------------------------------------------------------------- |
 | Description      | Operator controls a mobile application on a tablet to identify and register a patient, verify eligibility for a dose and store these interactions in a central database.|
 
-
-| Screens          | 
-*	Login
-*	Select location
-*	Start workflow
+| Screens          | *	Login *	Select location * Start workflow
 *	Scan card with QR code, representing his unique ID
 *	Scan patient iris (left and right eye)
 *	Take patient photo
