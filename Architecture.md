@@ -9,4 +9,4 @@
 
 | Component        | OpenMRS Backend|
 | ---------------  | ------------------------------------------------------------------------------------------------- |
-| Description      | Backend system that provides functionalitiy for: <br> * Campaign configuration, including sites and participant home location metadata            <br> * Participant Management <br> * Visit Management and schedule creation |
+| Description      | Backend system that provides functionalitiy for: <br> * Campaign configuration, including sites and participant home location metadata                       <br> * Participant Management <br> * Visit Management and schedule creation |
