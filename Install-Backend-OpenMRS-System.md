@@ -56,6 +56,6 @@ Where X.Y.Z is a version of the distribution package. <br>
 Verification of the loaded image can be done by running following command: <br>
 _docker images_ <br>
 The result should be a list of all images in your local Docker, expected result should look similar to the following: <br>
-|REPOSITORY|	TAG|	IMAGE ID|	CREATED |	SIZE|
-|openmrscfldistrovmp|	1.1.6|	3d70715b03e6|	41 minutes ago|	816MB|
+|REPOSITORY         |	TAG     |	IMAGE ID    |	CREATED       |	SIZE    |
+|openmrscfldistrovmp|	1.1.6   |	3d70715b03e6|	41 minutes ago|	816MB   |
 
