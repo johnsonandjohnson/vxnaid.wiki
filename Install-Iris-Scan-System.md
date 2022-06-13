@@ -14,15 +14,25 @@ The NServer requires activation of NServer and IrisMatcher licenses.
 
 ### Configuration
 
-* Create new database schema and new user with privileges listed in command below. The schema and user are going to be used by the NServer.
-
-  * <span style="color: blue;"> GRANT INSERT, DELETE, UPDATE, SELECT, DROP, CREATE ON </span> <span style="color: red;">schema</span> <span style="color: blue;"> TO </span> <span style="color: red;"> db_user @ localhost </span> <span style="color: blue;"> IDENTIFIED BY </span> <span style="color: red;"> 'password' </span>
+1. Create new database schema and new user with privileges listed in command below. The schema and user are going to be used by the NServer.
 
 ```sql
 GRANT INSERT, DELETE, UPDATE, SELECT, DROP, CREATE ON <schema>.* TO <db_user>@localhost IDENTIFIED BY '<password>'; 
 ``` 
 
-de
+2. Create the user table within the new schema
+    1. Create table
+    ```sql
+CREATE TABLE usertbl
+  (
+     template LONGBLOB NOT NULL,
+     dbid     TINYTEXT NOT NULL,
+     id       INT(11) NOT NULL auto_increment,
+     PRIMARY KEY (`id`)
+  )
+``` 
+
+    2. 
 
 
 <span style="color: red;">text</span>
