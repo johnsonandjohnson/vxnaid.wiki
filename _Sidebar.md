@@ -28,5 +28,8 @@
 <details>
 <summary>Admin Platform Setup</summary>
 
-* [[Installation Guide|Dev-Installation-Guide]]
+* [[Architecture|Architecture]]
+* [[Install Iris Scan System|Install-Iris-Scan-System]]
+* [[Install Backend OpenMRS system|Install-Backend-OpenMRS-System]]
+* [[Install Android Tablet Application|Install-Android-Tablet-Application]]
 </details>
