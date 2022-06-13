@@ -28,7 +28,7 @@ When the provided file is accepted and ready to be uploaded, a success message w
 
 When you click the  “Upload file” button, the confirmation popup will appear. Select “no” to cancel. Select “yes” to proceed. 
 
-**Note: **The file provided will overwrite already existing data. Make sure that the file you are uploading is correct. 
+**Note:** The file provided will overwrite already existing data. Make sure that the file you are uploading is correct. 
 
 [[/uploads/Translations-6.png]]
 
