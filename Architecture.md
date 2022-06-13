@@ -9,3 +9,10 @@
 | Iris Scan system      | Integration with Neurotechnology biometrics tool to perform iris scan of patient to identify against the patient database. |
 | Messaging      | Patient mobile phone numbers are captured during registration. Messages may be sent to this number (sms, telephone call, ...) to confirm their registration, remind them of follow ups or after the final session.<br><br> Ad-hoc messages should be possible: send non-scheduled message to all patients in a campaign or to a specific person.|
 | Reporting      | Reporting on aggregate numbers for studies, as well as more detailed view for operators.<br><br> Compliance metrics: how many outside window, inside window but not dosed, how many of dose 1, dose 2, missed|
+
+## Scalability
+
+The application is scalable to a high volume of patients and sites:
+*	Up to 20 sites
+*	Up to 100 operators
+*	Up to 80.000 patients
