@@ -16,7 +16,7 @@ The NServer requires activation of NServer and IrisMatcher licenses.
 
 * Create new database schema and new user with privileges listed in command below. The schema and user are going to be used by the NServer.
 
-  * <span style="color: blue;">1.	GRANT INSERT, DELETE, UPDATE, SELECT, DROP, CREATE 	ON /span>
+  * <span style="color: blue;"> GRANT INSERT, DELETE, UPDATE, SELECT, DROP, CREATE ON </span> <span style="color: red;">schema</span>
 
 
 <span style="color: red;">text</span>
