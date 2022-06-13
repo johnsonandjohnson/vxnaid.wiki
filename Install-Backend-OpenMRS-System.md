@@ -70,9 +70,8 @@ The .env file contains configuration specific for each environment. The followin
 |INITIAL_STARTUP    |	False   |	Configures whether the next startup is the Initial Startup.   |	
 |TOMCAT_PORT    |	80   |	The HTTP port of the Docker host machine which is going to be used by the application.  |	
 |DB_HOST    |	myDatabase.abc123.eu-west-1.rds.amazonaws.com   |	The host name or IP address of the MySQL database server. Must be accessible from Docker host.  |	
-|DB_USERNAME   |	openmrs   |	The database username for the application to use. This user must have full access to `openmrs` schema. |	
+|DB_USERNAME   |	openmrs   |	The database username for the application to use. This user must have full access to `openmrs` schema. |	|DB_PASSWORD |	S3cretP4$$w0rd  |	The database user password. Once the system has started it must be removed.  |	
 
-|INITIAL_STARTUP    |	False   |	Configures whether the next startup is the Initial Startup.   |	
 |TOMCAT_PORT    |	80   |	The HTTP port of the Docker host machine which is going to be used by the application.  |	
 |INITIAL_STARTUP    |	False   |	Configures whether the next startup is the Initial Startup.   |	
 |TOMCAT_PORT    |	80   |	The HTTP port of the Docker host machine which is going to be used by the application.  |	
