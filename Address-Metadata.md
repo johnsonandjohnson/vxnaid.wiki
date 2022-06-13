@@ -60,20 +60,18 @@ Before uploading a file, you need to select one of the following options:
 
 When the desired option is selected, click the “Upload File” button.
 
-[[/uploads/Address-Metadata-9.png]]
-
 ## Confirmation message
 
 After clicking the “Upload File” button, a confirmation pop-up with a message corresponding to the chosen upload approach is displayed. Select “No” to cancel the action. Select “Yes” to proceed.
 
+[[/uploads/Address-Metadata-9.png]]
 [[/uploads/Address-Metadata-10.png]]
-[[/uploads/Address-Metadata-11.png]]
 
 ## Upload Failed
 
 When the user successfully attached the file, but there was an issue with uploading it, an error message will be displayed. 
 
-[[/uploads/Address-Metadata-12.png]]
+[[/uploads/Address-Metadata-11.png]]
 
 ## Uploaded successfull
 
@@ -81,8 +79,8 @@ When the upload is successful, the file view window will be displayed in the “
 
 **Note:** Uploaded file is automatically saved.
 
-[[/uploads/Address-Metadata-13.png]]
+[[/uploads/Address-Metadata-12.png]]
 
 If the uploaded file contained invalid records, a message will be displayed with information of the invalid records and a link to download the report. The report will indicate the error message for each invalid record.
 
-[[/uploads/Address-Metadata-14.png]]
+[[/uploads/Address-Metadata-13.png]]
