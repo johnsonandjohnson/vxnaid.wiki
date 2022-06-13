@@ -91,51 +91,51 @@ The following steps describe how to obtain, configure and start NServer applicat
     5.	Configure database connection between NServer and its database. Use the  _Nserver.ODBC_Sample.conf_ file to create _Nserver.conf_ file, both files should be in _Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/NServer_.
         1.	_The Nserver.ODBC_Sample.conf_ file snippet with explanation:
                 ```sql
-# Address and port for client connections which NServer will bind on its host machine
-addressServer.ClientListenAddr = 0.0.0.0
-portServer.ClientListenPort = 8080
-
-# Address and port for admin connections which NServer will bind on its host machine
-addressServer.AdminListenAddr = 0.0.0.0
-portServer.Admi nListenPort = 8443
-
-# Log file
-nameServer.LogFileName = NServer.log
-# Logging method
-# 0-none, 1-stdout, 2-stderr, 4-syslog, 8-file, 16-remote
-loggerServer.DefaultLogMethod = 8
-
-# SQL driver name
-Server.SqlDriverName = ODBC
-
-# MySQL data source
-Server.SqDataSourceName = DSN=<schema_name>;CharSet=utf8;BIG_PACKETS=8;
-
-# SQL data query, data will be splitted to all nodes
-Server.SqlQueryPattern = select dbid,template,firstName,lastName,dateOfBirth,phone,address,city,postalCode,creator,creationDate,modifiedBy,modificationDate from usertbl
-
-# Data update query, data will be updated for all nodes
-Server.SqlUpdateQueryPattern = select dbid,template,firstName,lastName,dateOfBirth,phone,address,city, postalCode,creator,creationDate,modifiedBy,modificationDate from usertbl where dbid = ?
-
-# Insert query pattern
-Server.SqlInsertQueryPattern = insert into usertbl (dbid,template,firstName,lastName,dateOfBirth,phone,address,city,postalCode,creator,creationDate,modifiedBy,modificationDate) values (@dbid@,@template@,@firstName@,@lastName@,@dateOfBirth@,@phone@,@address@,@city@,@postalCode@,@creator@,@creationDate@,@modifiedBy@,@modificationDate@)
-
-# Query delete template
-Server.SqlDeleteQueryPattern = delete from usertbl where dbid = ?
-
-# Data query column name for splitting data to nodes
-Server.SqlUidColumnName = dbid
-
-# Data query column name for extracted fingerprint data
-Server.SqlTemplateColumnName = template
-
-# Biographic data schema
-Server.BiographicDataSchema = (firstName string, lastName string, dateOfBirth string, phone string, address string, city string, postalCode string, creator string, creationDate string ,modifiedBy string ,modificationDate string)
-
-# Maximum running task count
-Server.MaxTaskCount = 1000
-
-# Additional licensing components that are needed for extraction related operations. If specified more than one, components should be separated by semicolon (for ex. Biometrics.VoiceSegmentation,Biometrics.VoiceExtraction)
-#Licensing.AdditionalComponents =
+                    # Address and port for client connections which NServer will bind on its host machine
+                    addressServer.ClientListenAddr = 0.0.0.0
+                    portServer.ClientListenPort = 8080
+                    
+                    # Address and port for admin connections which NServer will bind on its host machine
+                    addressServer.AdminListenAddr = 0.0.0.0
+                    portServer.Admi nListenPort = 8443
+                    
+                    # Log file
+                    nameServer.LogFileName = NServer.log
+                    # Logging method
+                    # 0-none, 1-stdout, 2-stderr, 4-syslog, 8-file, 16-remote
+                    loggerServer.DefaultLogMethod = 8
+                    
+                    # SQL driver name
+                    Server.SqlDriverName = ODBC
+                    
+                    # MySQL data source
+                    Server.SqDataSourceName = DSN=<schema_name>;CharSet=utf8;BIG_PACKETS=8;
+                    
+                    # SQL data query, data will be splitted to all nodes
+                    Server.SqlQueryPattern = select dbid,template,firstName,lastName,dateOfBirth,phone,address,city,postalCode,creator,creationDate,modifiedBy,modificationDate from usertbl
+                    
+                    # Data update query, data will be updated for all nodes
+                    Server.SqlUpdateQueryPattern = select dbid,template,firstName,lastName,dateOfBirth,phone,address,city, postalCode,creator,creationDate,modifiedBy,modificationDate from usertbl where dbid = ?
+                    
+                    # Insert query pattern
+                    Server.SqlInsertQueryPattern = insert into usertbl (dbid,template,firstName,lastName,dateOfBirth,phone,address,city,postalCode,creator,creationDate,modifiedBy,modificationDate) values (@dbid@,@template@,@firstName@,@lastName@,@dateOfBirth@,@phone@,@address@,@city@,@postalCode@,@creator@,@creationDate@,@modifiedBy@,@modificationDate@)
+                    
+                    # Query delete template
+                    Server.SqlDeleteQueryPattern = delete from usertbl where dbid = ?
+                    
+                    # Data query column name for splitting data to nodes
+                    Server.SqlUidColumnName = dbid
+                    
+                    # Data query column name for extracted fingerprint data
+                    Server.SqlTemplateColumnName = template
+                    
+                    # Biographic data schema
+                    Server.BiographicDataSchema = (firstName string, lastName string, dateOfBirth string, phone string, address string, city string, postalCode string, creator string, creationDate string ,modifiedBy string ,modificationDate string)
+                    
+                    # Maximum running task count
+                    Server.MaxTaskCount = 1000
+                    
+                    # Additional licensing components that are needed for extraction related operations. If specified more than one, components should be separated by semicolon (for ex. Biometrics.VoiceSegmentation,Biometrics.VoiceExtraction)
+                    #Licensing.AdditionalComponents =
                 ``` 
 
