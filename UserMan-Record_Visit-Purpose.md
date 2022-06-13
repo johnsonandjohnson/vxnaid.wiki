@@ -8,6 +8,8 @@ After selecting a matching participant or creating a new participant you can rec
 
 When you choose to record a dosing visit, you will see the time window which is valid to provide the next scheduled dose. When the current time is within the preferred time window, the dates will be shown in green. If the current time is outside the preferred time window, the dates will be shown in red, as can be seen in the screenshot below. 
 
+<img src= "/wiki/uploads/RecordVisitPurpose-2.png" alt="drawing" width="200"/>
+
 [[/uploads/RecordVisitPurpose-2.png]]
 
 In both cases the dose can (still) be given and the dosing visit can be recorded. That choice to vaccinate is up to the operator in consultation with the relevant clinical team. If all planned dosing visits have been confirmed in the application, this will be indicated on the page (see image below), and you will not be able to submit any new dosing visits. 
