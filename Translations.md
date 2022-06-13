@@ -2,7 +2,7 @@
 
 To access the “Manage Translations” page, you need to select the “Configure Metadata” and click the “Manage Translations” link in the “VMP” section. 
 
-**Note: ** This page only applies to the operator app, not the CFL portal. 
+**Note:** This page only applies to the operator app, not the CFL portal. 
 
 [[/uploads/Translations-1.png]]
 
