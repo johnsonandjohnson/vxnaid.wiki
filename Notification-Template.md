@@ -18,7 +18,9 @@ Injected services are values that represent the map of services that should be i
 
 [[/uploads/Notification-Templates-4.png]]
 
-Click the “expand” icon to view or edit all the fields. To add a new Key, select the “+” icon. To erase chosen Keys, click the “-” icon. 
+Click the “expand” icon to view or edit all the fields. To add a new Key, select the “+” icon. To erase chosen Keys, click the “-” icon.
+
+
 [[/uploads/Notification-Templates-5.png]]
 
 ## Default Templates
