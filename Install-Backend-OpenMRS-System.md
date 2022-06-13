@@ -41,8 +41,10 @@ Updating application requires loading a new version of Docker image.
 
 All commands must be executed from the root directory of the distribution package:
 
-_<root-directory>/
+```
+<root-directory>/
 ├── .env
 ├── docker-compose.run.yml
-└── openmrscfldistrovmp_X.Y.Z.tar.gz_
+└── openmrscfldistrovmp_X.Y.Z.tar.gz
+```
 
