@@ -19,6 +19,7 @@
 * [[Configuration Page|Configuration-Page]]
 * [[Notification Templates|Notification-Template]]
 * [[Notification Configuration|Notification-Configuration]]
+* [[Regimens|Regimens]]
 * [[Translations|Translations]]
 * [[Vaccincation Schedule|Vaccination-Schedule]]
 
