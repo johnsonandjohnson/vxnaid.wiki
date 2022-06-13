@@ -60,3 +60,14 @@ CREATE INDEX index_dbid
 ``` 
 
 ## NServer Application Installation
+
+The following steps describe how to obtain, configure and start NServer application on a destination server. The destination server must run any 64-bit Linux distribution.
+
+1.	Download the Neurotechnology licensed SDK and upload to the server where you want to install Iris NServer.
+2.	Extract the SDK ZIP file “Neurotec_Biometric_10_0_SDK_2018-01-23.zip” in the server.
+    1.	Suggested extraction location: /opt/Neurotec_Biometric
+
+
+
+
+
