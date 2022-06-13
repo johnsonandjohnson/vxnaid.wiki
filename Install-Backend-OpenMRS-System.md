@@ -27,3 +27,16 @@ Building package requires Docker Engine and Docker Compose to be installed.
 1.	Download the _cfl-openmrs/VMP_ GIT project from the publicly available Connect for Life repository.
 2.	Check the included _cfl/README.md_ file and follow instructions from the Production section.
 
+## Installation
+
+The Connect for Life backend application is packaged as a Docker image. Together with an image file (tar.gz archive) a _docker-compose.run.yml_ file and _.env_ file are distributed.
+
+### Startup process
+
+When using an empty database, the first startup is considered as Initial Startup. During the Initial Startup the database tables are created, and the initial data is loaded – this includes an import of CIEL Concept Directory package maintained by Open Concept Lab (OCL) initiative. The Initial Startup must be explicitly configured and takes considerable amount of time – depending on machine from 15 minutes to couple of hours.
+
+Following application restarts can be performed using regular Docker commands.
+
+Updating application requires loading a new version of Docker image.
+
+All commands must be executed from the root directory of the distribution package:
