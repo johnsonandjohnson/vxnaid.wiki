@@ -23,9 +23,9 @@ ON <schema>.* TO <db_user>@localhost IDENTIFIED BY '<password>';
 
 Create the user table within the new schema
 
-*Create table
+* Create table
 
-    ```sql
+```sql
 CREATE TABLE usertbl
   (
      template LONGBLOB NOT NULL,
@@ -35,7 +35,28 @@ CREATE TABLE usertbl
   )
 ``` 
 
-    2. 
+* Add the biographic fields
 
+```sql
+ALTER TABLE `<schema>`.`usertbl`
+  ADD COLUMN `firstname` VARCHAR(50) NULL after `id`,
+  ADD COLUMN `lastname` VARCHAR(50) NULL after `firstname`,
+  ADD COLUMN `dateofbirth` VARCHAR(10) NULL after `lastname`,
+  ADD COLUMN `phone` VARCHAR(15) NULL after `dateofbirth`,
+  ADD COLUMN `address` VARCHAR(255) NULL after `phone`,
+  ADD COLUMN `city` VARCHAR(20) NULL after `address`,
+  ADD COLUMN `postalcode` VARCHAR(10) NULL after `city`,
+  ADD COLUMN `creator` VARCHAR(50) NULL after `postalcode`,
+  ADD COLUMN `creationdate` VARCHAR(50) NULL after `creator`,
+  ADD COLUMN `modifiedby` VARCHAR(50) NULL after `creationdate`,
+  ADD COLUMN `modificationdate` VARCHAR(50) NULL after `modifiedby`; 
+``` 
 
-<span style="color: red;">text</span>
+* Create Index
+
+```sql
+CREATE INDEX index_dbid
+  ON usertbl (Dbid(10));
+``` 
+
+## NServer Application Installation
