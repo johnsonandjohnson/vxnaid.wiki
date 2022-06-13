@@ -16,3 +16,9 @@ The installation requires:
     *	Schema name must be `openmrs`
     *	Character set must be `utf8`
     *	For collation `utf8_unicide_ci` is preferred
+
+## Preparation
+
+Before the installation of Connect for Life backend application can happen, you need to obtain the VMP package. You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources.
+
+### Building package
