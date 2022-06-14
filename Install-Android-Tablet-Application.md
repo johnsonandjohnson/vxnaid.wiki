@@ -28,3 +28,25 @@ The APK is not available from the Google Play Store and will need to be manually
         
 3.	Locate the apk file and tap it to install. If you could not follow the instructions in step 2, you will get a prompt here to take you to the settings menu where you can allow installation from unknown sources.
 
+## Configuuring the backend URL
+
+The backend system to connect to can be configured from the settings in the login screen of the app. This allows you to distribute the same application .apk file for multiple deployments that connect to different backend systems.
+
+1.	On the login screen, tap the settings icon in the top-right.
+
+[[/uploads/AdminSetup-1.png]]
+[[/uploads/AdminSetup-2.png]]
+
+2.	In the backend URL field, enter the URL for the backend server to connect to. This value will be stored and thus only needs to be configured once. If you tap the reset icon to the right of this field, it will be reset to the default value configured in the source code.
+
+[[/uploads/AdminSetup-3.png]]
+
+### Configuring the Iris Scan License
+
+The iris scan functionality requires a Neurotechnology 'IrisExtractor' license. Currently, the app expects an internet license file with the .lic extension to be placed on the SD-card in the directory: 
+
+/Android/data/com.jnj.vaccinetracker/files/Licenses
+
+In a future revision, the application will receive the license key directly from the backend server.
+
+
