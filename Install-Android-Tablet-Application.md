@@ -23,8 +23,8 @@ The APK is not available from the Google Play Store and will need to be manually
 1. 	Prepare an SD-card suitable for your table device with the .apk file or download it directly onto the device using a web browser.
 2.	Enable the installation of apps from unknown sources in the settings. The location of this setting differs depending on your device manufacturer:
 
-            1.	Samsung: Settings > Biometrics and Security > Install Unknown Apps. Tap on 'My Files' (or the applicable browser from which you will install the apk) and ensure 'Allow from this source' is enabled.
-            2.	Google: Settings > Apps & Notifications > Advances > Special App Access > Install Unknown Apps. Tap on 'Files' (or the applicable browser from which you will install the apk) and ensure 'Allow from this source' is enabled.
+        1.	Samsung: Settings > Biometrics and Security > Install Unknown Apps. Tap on 'My Files' (or the applicable browser from which you will install the apk) and ensure 'Allow from this source' is enabled.
+        2.	Google: Settings > Apps & Notifications > Advances > Special App Access > Install Unknown Apps. Tap on 'Files' (or the applicable browser from which you will install the apk) and ensure 'Allow from this source' is enabled.
             
 3.	Locate the apk file and tap it to install. If you could not follow the instructions in step 2, you will get a prompt here to take you to the settings menu where you can allow installation from unknown sources.
 
