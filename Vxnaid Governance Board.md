@@ -47,7 +47,7 @@ During the Governance meetings the board classifies the requests as follows:
 
 # 4 Governance process
 
-![Governance process](/uploads/Governance process.png)
+![Governance process](./uploads/Governance process.png)
 
 
 # 5 Governance meetings
