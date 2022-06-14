@@ -51,10 +51,15 @@ All commands must be executed from the root directory of the distribution packag
 ### Loading an image
 
 The Docker image must be loaded first, to do this run following command: <br>
+
 _docker load < openmrscfldistrovmp_X.Y.Z.tar.gz_ <br>
+
 Where X.Y.Z is a version of the distribution package. <br>
+
 Verification of the loaded image can be done by running following command: <br>
+
 _docker images_ <br>
+
 The result should be a list of all images in your local Docker, expected result should look similar to the following: <br>
 
 |REPOSITORY             |	TAG     |	IMAGE ID        |	CREATED         |	SIZE    |
