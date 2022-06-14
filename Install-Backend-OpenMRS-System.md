@@ -82,4 +82,15 @@ The .env file contains configuration specific for each environment. The followin
 |BIOMETRIC_DB_PORT   |	1433   |	The port of Biometric database server.   |	
 |BIOMETRIC_DB_USERNAME  |	cfl_demo_iris   |	The Biometric server user used by the application to access the Biometric  |	
 |BIOMETRIC_DB_PASSWORD  |	S3cretP4$$w0rd  |The password for the Biometric server user.   |	
-|BIOMETRIC_DB_FETCH_SIZE  |	1000   |	The JDBC statement fetch size to be used by Biometric module when reading Biometric database.  |	
+|BIOMETRIC_DB_FETCH_SIZE  |	1000   |	The JDBC statement fetch size to be used by Biometric module when reading Biometric database.  |
+
+### Initial Startup of the Connect for Life Application
+
+Verify that:
+
+*	Database is configured as required, is running and is accessible from Docker host.
+*	The .env file contains proper configuration. 
+*   *	Especially verify if Initial Startup property is set to true.
+
+Run following command to start loaded image using .env configuration.
+
