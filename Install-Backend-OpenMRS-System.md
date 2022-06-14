@@ -90,7 +90,7 @@ Verify that:
 
 *	Database is configured as required, is running and is accessible from Docker host.
 *	The .env file contains proper configuration. 
-*   *	Especially verify if Initial Startup property is set to true.
+   *	Especially verify if Initial Startup property is set to true.
 
 Run following command to start loaded image using .env configuration.
 
