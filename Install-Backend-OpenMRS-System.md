@@ -90,7 +90,63 @@ Verify that:
 
 *	Database is configured as required, is running and is accessible from Docker host.
 *	The .env file contains proper configuration. 
-   *	Especially verify if Initial Startup property is set to true.
+    *	**Especially verify if Initial Startup property is set to true.**
 
 Run following command to start loaded image using .env configuration.
+
+_docker-compose -f docker-compose.run.yml up -d web_
+
+Optionally, inspect log output by running following command. It will print new log entries as they appear. Be cautious that during the Initial Startup the application will print huge amount of log entries during import of OCL Concepts.
+
+_docker logs -f --tail 500 cfl_web_1_
+
+### After initial Startup
+
+**The Initial Startup should be performed only once.** 
+To ensure that, once the Initial Startup is complete you should perform following steps:
+
+*	Set INITIAL_STARTUP property in the .env file to false.
+*	Run command:
+    *	_docker-compose -f docker-compose.run.yml up -d web_
+
+From now on, you can use regular docker commands to stop, start or restart application container:
+
+To simply restart application container run:
+
+_docker restart cfl_web_1_
+
+### Application update
+
+To update running application to the new version of VMP distribution you need the Docker image of the new version and new _docker-compose.run.yml._
+
+The image contains the new version of the application, the YML file contains configuration which tells Docker to use the new version.
+
+The _.env_ file should stay the same unless explicit information is provided with the new version.
+
+The new image has to be loaded into Docker.
+
+_docker load < openmrscfldistrovmp_X.Y.Z.tar.gz_
+
+Where X.Y.Z is a new version of the distribution package.
+
+Listing all images in Docker should show image with a new version and any previous version:
+
+docker images
+
+Example result:
+
+|REPOSITORY             |	TAG     |	IMAGE ID        |	CREATED         |	SIZE    |
+| ---------------       | --------- | ----------------- | ----------------- | --------- |
+|openmrscfldistrovmp    |	1.1.6   |	3d70715b03e6    |	41 minutes ago  |	816MB   |
+|openmrscfldistrovmp    |	1.1.5   |	2d69615b03c5    |	2 days ago      |	816MB   |
+
+During update, the **INITIAL_STARTU**P property in the _.env_ file **must be false**.
+
+Run following command to stop running the application and start a new version.
+
+_docker-compose -f docker-compose.run.yml up -d web_
+
+Optionally, inspect log output by running following command.
+
+_docker logs -f --tail 500 cfl_web_1_
 
