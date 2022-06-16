@@ -27,9 +27,8 @@ The main components of the application are:
 
 The wiki is structured in four categories: 
 
-1. Set up the platform [Manage Regimens](/wiki/Architecture.md) (link to the Admin platform set up) 
-2. Configure the platform to accommodate the specifications of the campaign you want to support [Manage Regimens](/wiki/Regimens.md)
- (link to the Admin configuration set up)
-3. Train end users [Manage Regimens](/wiki/UserMan-Application-Workflow.md) (link to user manual)
-4. If changes required consult governance [Manage Regimens](/wiki/Vxnaid Governance Board.md) (link to governance)
+1. Set up the platform [SetUp Platform](/wiki/Architecture.md)
+2. Configure the platform to accommodate the specifications of the campaign you want to support [Configuration](/wiki/Configuration-Page.md)
+3. Train end users and user experience [UserManual](/wiki/UserMan-Application-Workflow.md)
+4. Managment of requested changes or issues [Governance](/wiki/Vxnaid Governance Board.md) 
 
