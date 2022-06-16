@@ -35,9 +35,6 @@
 * [[Report issues|UserMan-Report-Issues]]
 </details>
 
-[Vxnaid Governance](./Vxnaid%20Governance%20Board)
-
-
 <details>
 <summary>Vxnaid Governance</summary>
 [[Vxnaid Governance|Vxnaid Governance Board]]
