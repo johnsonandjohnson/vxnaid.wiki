@@ -23,8 +23,8 @@ The main components of the application are:
 
 ## Scalability
 
-The application is scalable to a high volume of patients and sites:
-*	Up to 20 sites
+The application is scalable to a high volume of patients and operators:
+
 *	Up to 1.000 operators
 *	Up to 500.000 patients
 
