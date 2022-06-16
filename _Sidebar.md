@@ -40,5 +40,5 @@
 
 <details>
 <summary>Vxnaid Governance</summary>
-[[Vxnaid Governance|Vxnaid%20Governance%20Board]]
+[[Vxnaid Governance|Vxnaid Governance Board]]
 </details>
