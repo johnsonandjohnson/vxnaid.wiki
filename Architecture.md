@@ -25,12 +25,10 @@ The main components of the application are:
 
 The application is scalable to a high volume of patients and sites:
 *	Up to 20 sites
-*	Up to 100 operators
-*	Up to 80.000 patients
+*	Up to 1.000 operators
+*	Up to 500.000 patients
 
-## Restrictions
 
-The platform can only be used online. No local on-site servers can be used.
 
 
 
