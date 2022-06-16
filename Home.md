@@ -22,3 +22,12 @@ The main components of the application are:
 •	Iris scan system (if used), is based on Neurotechnology VeriEye technology
 
 [[/uploads/Intro-2.png]]
+
+# Structure of wiki #
+
+The wiki is structured in four categories: 
+
+A)	Set up the platform (link to the Admin platform set up) 
+B)	Configure the platform to accommodate the specifications of the campaign you want to support (link to the Admin configuration set up)
+C)	Train end users (link to user manual)
+D)	If changes required consult governance (link to governance)
