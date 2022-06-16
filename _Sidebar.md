@@ -1,6 +1,28 @@
 [Home](./Home)
 
-[Vxnaid Governance](./Vxnaid%20Governance%20Board)
+</details>
+
+<details>
+<summary>Admin Platform Setup</summary>
+
+* [[Architecture|Architecture]]
+* [[Install Iris Scan System|Install-Iris-Scan-System]]
+* [[Install Backend OpenMRS system|Install-Backend-OpenMRS-System]]
+* [[Install Android Tablet Application|Install-Android-Tablet-Application]]
+</details>
+
+
+<details>
+<summary>Admin Configuration Platform</summary>
+
+* [[Address Metadata|Address-Metadata]]
+* [[Configuration Page|Configuration-Page]]
+* [[Notification Templates|Notification-Template]]
+* [[Notification Configuration|Notification-Configuration]]
+* [[Regimens|Regimens]]
+* [[Translations|Translations]]
+* [[Vaccincation Schedule|Vaccination-Schedule]]
+
 
 <details>
 <summary>User Manual</summary>
@@ -15,24 +37,4 @@
 * [[Report issues|UserMan-Report-Issues]]
 </details>
 
-<details>
-<summary>Admin Configuration Platform</summary>
-
-* [[Address Metadata|Address-Metadata]]
-* [[Configuration Page|Configuration-Page]]
-* [[Notification Templates|Notification-Template]]
-* [[Notification Configuration|Notification-Configuration]]
-* [[Regimens|Regimens]]
-* [[Translations|Translations]]
-* [[Vaccincation Schedule|Vaccination-Schedule]]
-
-</details>
-
-<details>
-<summary>Admin Platform Setup</summary>
-
-* [[Architecture|Architecture]]
-* [[Install Iris Scan System|Install-Iris-Scan-System]]
-* [[Install Backend OpenMRS system|Install-Backend-OpenMRS-System]]
-* [[Install Android Tablet Application|Install-Android-Tablet-Application]]
-</details>
+[Vxnaid Governance](./Vxnaid%20Governance%20Board)
