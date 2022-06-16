@@ -28,7 +28,7 @@ The APK is not available from the Google Play Store and will need to be manually
         
 3.	Locate the apk file and tap it to install. If you could not follow the instructions in step 2, you will get a prompt here to take you to the settings menu where you can allow installation from unknown sources.
 
-## Configuuring the backend URL
+## Configuring the backend URL
 
 The backend system to connect to can be configured from the settings in the login screen of the app. This allows you to distribute the same application .apk file for multiple deployments that connect to different backend systems.
 
