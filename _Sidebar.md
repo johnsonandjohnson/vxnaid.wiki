@@ -19,7 +19,7 @@
 * [[Notification Configuration|Notification-Configuration]]
 * [[Regimens|Regimens]]
 * [[Translations|Translations]]
-* [[Vaccincation Schedule|Vaccination-Schedule]]
+* [[Vaccination Schedule|Vaccination-Schedule]]
 </details>
 
 <details>
