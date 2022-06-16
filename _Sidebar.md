@@ -1,7 +1,5 @@
 [Home](./Home)
 
-</details>
-
 <details>
 <summary>Admin Platform Setup</summary>
 
@@ -22,7 +20,7 @@
 * [[Regimens|Regimens]]
 * [[Translations|Translations]]
 * [[Vaccincation Schedule|Vaccination-Schedule]]
-
+</details>
 
 <details>
 <summary>User Manual</summary>
