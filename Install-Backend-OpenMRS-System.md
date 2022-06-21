@@ -19,7 +19,7 @@ The installation requires:
 
 ## Preparation
 
-Before the installation of Connect for Life backend application can happen, you need to obtain the VMP package. You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources.
+Before the installation of Connect for Life backend application can happen, you need to obtain the Vxnaid package. You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources.
 
 ### Building package
 
@@ -122,7 +122,7 @@ _docker restart cfl_web_1_
 
 ### Application update
 
-To update running application to the new version of VMP distribution you need the Docker image of the new version and new _docker-compose.run.yml._
+To update running application to the new version of Vxnaid distribution you need the Docker image of the new version and new _docker-compose.run.yml._
 
 The image contains the new version of the application, the YML file contains configuration which tells Docker to use the new version.
 
