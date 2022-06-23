@@ -16,10 +16,10 @@ The engagement modality of the platform uses basic phone technology to reach the
 The Vxnaid™ application itself is a stand-alone application built by J&J.
 
 The main components of the application are:
-•	Tablet Application for Operator
-•	Back-end OpenMRS-based Platform Configurator for management of vaccination campaign or study set-up and event scheduling
-•	Intermediate API layer
-•	Iris scan system (if used), is based on Neurotechnology VeriEye technology
+* Tablet Application for Operator
+* Back-end OpenMRS-based Platform Configurator for management of vaccination campaign or study set-up and event scheduling
+* Intermediate API layer
+* Iris scan system (if used), is based on Neurotechnology VeriEye technology
 
 [[/uploads/Intro-2.png]]
 
