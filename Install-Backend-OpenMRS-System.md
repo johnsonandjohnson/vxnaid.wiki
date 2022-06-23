@@ -19,7 +19,7 @@ The installation requires:
 
 ## Preparation
 
-Before the installation of Connect for Life backend application can happen, you need to obtain the Vxnaid package. This can be found [here](https://github.com/orgs/johnsonandjohnson/vxnaid). You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources.
+Before the installation of Connect for Life backend application can happen, you need to obtain the Vxnaid package. This can be found [here](https://github.com/orgs/johnsonandjohnson/openmrs-distro-vxnaid). You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources.
 
 ### Building package
 
