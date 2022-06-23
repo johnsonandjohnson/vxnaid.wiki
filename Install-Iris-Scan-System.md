@@ -1,6 +1,6 @@
 # Install Iris Scan System
 
-The Iris Scan system consists of an application – NServer – which performs biometric template matching and database which stores application user details and peoples’ biographic and Iris scan template.
+The Iris Scan system consists of an application – NServer – which performs biometric template matching and a database which stores the application user details and peoples’ biographic and Iris scan template.
 
 The NServer requires activation of NServer and IrisMatcher licenses.
 
