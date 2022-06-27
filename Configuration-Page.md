@@ -28,7 +28,7 @@ To add a new manufacturer, select the “+” icon. To erase one of the manufact
 
 [[/uploads/Configuration-6.png]]
 
-**Regimen** - Dosing regimens that participants can follow. The expected manufacturer for each dose should be listed. All regimens must be configured on the [Manage Vaccination Schedule](/wiki/Vaccination-Schedule.md) page. 
+**Regimen** - Dosing regimens that participants can follow. The expected manufacturer for each dose should be listed. All regimens must be configured on the [Manage Vaccination Schedule](https://github.com/johnsonandjohnson/vxnaid/wiki/Vaccination-Schedule) page. 
 
 **Note:** The regimens that are already in use cannot be removed from the list. 
 
@@ -63,10 +63,10 @@ To add a new manufacturer, select the “+” icon. To erase one of the manufact
 
 [[/uploads/Configuration-15.png]]
 
-As each country has a different way of handling the address data, this section is used to define the address hierarchy by country, making use of the imported address data on the [Manage Address Data](/wiki/Address-Metadata.md) page.
+As each country has a different way of handling the address data, this section is used to define the address hierarchy by country, making use of the imported address data on the [Manage Address Data](https://github.com/johnsonandjohnson/vxnaid/wiki/Address-Metadata) page.
 The “Field type” dropdown contains 2 options: “Master Address Data” and “Free Text”.
 
-* Master Address Data: This type is linked with the data from [Manage Address Data](/wiki/Address-Metadata.md) and it represents a dropdown. The admin can select a maximum of 4 “Master Address Data” dropdowns.
+* Master Address Data: This type is linked with the data from [Manage Address Data](https://github.com/johnsonandjohnson/vxnaid/wiki/Address-Metadata) and it represents a dropdown. The admin can select a maximum of 4 “Master Address Data” dropdowns.
      * The first occurring type will be linked to "Hierarchy level 2"
      * The second occurring type will be linked to "Hierarchy level 3"
      * The third occurring type will be linked to "Hierarchy level 4"
