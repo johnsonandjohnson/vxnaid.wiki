@@ -7,7 +7,7 @@ To access the “Manage Vaccination Schedule” page, you need to select the “
 [[/uploads/Vaccination-Schedule-2.png]]
 
 ## Add New Regimen
-**Note:** Before configuring Vaccination Schedule, you need to first configure the Regimens. You can read more on how to configure Regimens here: [Manage Regimens](/wiki/Regimens.md) page.
+**Note:** Before configuring Vaccination Schedule, you need to first configure the Regimens. You can read more on how to configure Regimens here: [Manage Regimens](https://github.com/johnsonandjohnson/vxnaid/wiki/Regimens) page.
 
 To add a new Regimen, click the “Add New Regimen” button. 
 
