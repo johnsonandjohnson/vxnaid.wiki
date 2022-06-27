@@ -2,7 +2,7 @@
 
 The “Manage Address Metadata” page defines the patient's address data across the CFL platform. For the app usage, this data is configurable on the “Manage Configuration” page in the “Address Fields” section. In this section, the admin can define populated dropdown fields which will then be displayed in the app.
 
-Go to  [Manage Configuration](/wiki/Configuration-Page.md) documentation to read more.
+Go to  [Manage Configuration](https://github.com/johnsonandjohnson/vxnaid/wiki/Configuration-Page) documentation to read more.
 
 To access the “Manage Address Data” page, you need to select the “Configure Metadata” and click the “Manage Address Data” link in the “VMP” section.
 
