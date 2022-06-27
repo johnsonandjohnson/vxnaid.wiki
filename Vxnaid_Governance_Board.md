@@ -1,3 +1,5 @@
+# Vxnaid Governance Board
+
 This page describes the Vxnaid Governance Board, its members and process.
 
 # 1 Vxnaid Governance Board members
