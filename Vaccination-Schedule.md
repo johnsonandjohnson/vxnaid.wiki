@@ -1,6 +1,6 @@
 # Manage Vaccination Schedule
 
-To access the “Manage Vaccination Schedule” page, you need to select the “Configure Metadata” and click the “Manage Vaccination Schedule” link in the “VMP” section. 
+To access the “Manage Vaccination Schedule” page, you need to select the “Configure Metadata” and click the “Manage Vaccination Schedule” link in the “Vxnaid” section. 
 
 [[/uploads/Vaccination-Schedule-1.png]]
 
