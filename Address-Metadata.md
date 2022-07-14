@@ -4,7 +4,7 @@ The “Manage Address Metadata” page defines the patient's address data across
 
 Go to  [Manage Configuration](https://github.com/johnsonandjohnson/vxnaid/wiki/Configuration-Page) documentation to read more.
 
-To access the “Manage Address Data” page, you need to select the “Configure Metadata” and click the “Manage Address Data” link in the “Vxnaid” section.
+To access the “Manage Address Data” page, you need to select the “Configure Metadata” and click the “Manage Address Data” link in the “CFL” section.
 
 [[/uploads/Address-Metadata-1.png]]
 [[/uploads/Address-Metadata-2.png]]
