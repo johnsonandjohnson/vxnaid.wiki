@@ -1,6 +1,6 @@
 # Manage Configuration
 
-To access the “Manage Configuration” page, you need to select the “Configure Metadata” and click the “Manage Configuration” link in the “VMP” section. 
+To access the “Manage Configuration” page, you need to select the “Configure Metadata” and click the “Manage Configuration” link in the “Vxnaid” section. 
 
 [[/uploads/Configuration-1.png]]
 
