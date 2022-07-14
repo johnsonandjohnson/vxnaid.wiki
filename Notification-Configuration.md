@@ -2,7 +2,7 @@
 
 The “Manage Notification Configuration” page allows you to configure call and SMS/Whatsapp providers and schedule the time window that the message should be sent to the patients for each country.
 
-To access the “Manage Notification Configuration” page, you need to select the “Configure Metadata” button and click the “Manage Configuration” link in the “Vxnaid” section. 
+To access the “Manage Notification Configuration” page, you need to select the “Configure Metadata” button and click the “Manage Configuration” link in the “CFL” section. 
 
 [[/uploads/Notification-Configuration-1.png]]
 
