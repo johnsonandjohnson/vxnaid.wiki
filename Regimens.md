@@ -1,6 +1,6 @@
 # Manage Regimens
 
-To access the “Manage Regimens” page, you need to select the “Configure Metadata” and click the “Manage Regimens” link in the “Vxnaid” section. 
+To access the “Manage Regimens” page, you need to select the “Configure Metadata” and click the “Manage Regimens” link in the “CFL” section. 
 [[/uploads/Regimens-1.png]]
 
 [[/uploads/Regimens-2.png]]
