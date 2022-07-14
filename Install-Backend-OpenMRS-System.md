@@ -2,7 +2,7 @@
 
 ## Requirements
 
-The Connect for Life backend application runs as a self-contained docker image with a connection to an external database.
+The J&J Vxnaid™ backend application runs as a self-contained docker image with a connection to an external database.
 The installation requires:
 *	Running MySQL 5.7 server.
 *	General purpose server with Docker Engine and Docker Compose installed.
@@ -19,21 +19,22 @@ The installation requires:
 
 ## Preparation
 
-Before the installation of Connect for Life backend application can happen, you need to obtain the Vxnaid package. This can be found [here](https://github.com/johnsonandjohnson/openmrs-distro-vxnaid). You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources.
+Before the installation of J&J Vxnaid™ backend application can happen, you need to obtain the J&J Vxnaid™ package. This can be found [here](https://github.com/johnsonandjohnson/openmrs-distro-vxnaid). You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources (link above).
 
 ### Building package
 
 Building package requires Docker Engine and Docker Compose to be installed.
-1.	Download the _cfl-openmrs/VMP_ GIT project from the publicly available Connect for Life repository.
+1.	Download the _openmrs-distro-vxnaid_ GIT project from the publicly available [J&J](https://github.com/johnsonandjohnson) repository.
 2.	Check the included _cfl/README.md_ file and follow instructions from the Production section.
+3.	After performing steps described in th README, you should get a Docker Image file openmrsvxnaid_X.Y.Z.tar.gz, where X.Y.Z is the current version of the package.
 
 ## Installation
 
-The Connect for Life backend application is packaged as a Docker image. Together with an image file (tar.gz archive) a _docker-compose.run.yml_ file and _.env_ file are distributed.
+The J&J Vxnaid™ backend application is packaged as a Docker image. Together with an image file (tar.gz archive) a _docker-compose.run.yml_ file and _.env_ file are distributed.
 
 ### Startup process
 
-When using an empty database, the first startup is considered as Initial Startup. During the Initial Startup the database tables are created, and the initial data is loaded – this includes an import of CIEL Concept Directory package maintained by Open Concept Lab (OCL) initiative. The Initial Startup must be explicitly configured and takes considerable amount of time – depending on machine from 15 minutes to couple of hours.
+When using an empty database, the first startup is considered as Initial Startup. During the Initial Startup the database tables are created, and the initial data is loaded – this includes an import of CIEL Concept Directory package maintained by Open Concept Lab ([OCL](https://openconceptlab.org/)) initiative. The Initial Startup must be explicitly configured and takes considerable amount of time – depending on machine from 15 minutes to couple of hours.
 
 Following application restarts can be performed using regular Docker commands.
 
@@ -45,14 +46,14 @@ All commands must be executed from the root directory of the distribution packag
 <root-directory>/
 ├── .env
 ├── docker-compose.run.yml
-└── openmrscfldistrovmp_X.Y.Z.tar.gz
+└── openmrsvxnaid_X.Y.Z.tar.gz
 ```
 
 ### Loading an image
 
 The Docker image must be loaded first, to do this run following command: <br>
 
-_docker load < openmrscfldistrovmp_X.Y.Z.tar.gz_ <br>
+_docker load < openmrsvxnaid_X.Y.Z.tar.gz_ <br>
 
 Where X.Y.Z is a version of the distribution package. <br>
 
@@ -64,7 +65,7 @@ The result should be a list of all images in your local Docker, expected result 
 
 |REPOSITORY             |	TAG     |	IMAGE ID        |	CREATED         |	SIZE    |
 | ---------------       | --------- | ----------------- | ----------------- | --------- |
-|openmrscfldistrovmp    |	1.1.6   |	3d70715b03e6    |	41 minutes ago  |	816MB   |
+|openmrsvxnaid          |	1.1.6   |	3d70715b03e6    |	41 minutes ago  |	816MB   |
 
 ### Environment configuration using.env
 
@@ -122,15 +123,15 @@ _docker restart cfl_web_1_
 
 ### Application update
 
-To update running application to the new version of Vxnaid distribution you need the Docker image of the new version and new _docker-compose.run.yml._
+To update running application to the new version of J&J Vxnaid™ distribution you need the Docker image of the new version and new _docker-compose.run.yml_.
 
-The image contains the new version of the application, the YML file contains configuration which tells Docker to use the new version.
+The image contains the new version of the application and the YML file contains configuration which tells Docker to use the new version.
 
 The _.env_ file should stay the same unless explicit information is provided with the new version.
 
 The new image has to be loaded into Docker.
 
-_docker load < openmrscfldistrovmp_X.Y.Z.tar.gz_
+_docker load < openmrsvxnaid_X.Y.Z.tar.gz_
 
 Where X.Y.Z is a new version of the distribution package.
 
@@ -142,10 +143,10 @@ Example result:
 
 |REPOSITORY             |	TAG     |	IMAGE ID        |	CREATED         |	SIZE    |
 | ---------------       | --------- | ----------------- | ----------------- | --------- |
-|openmrscfldistrovmp    |	1.1.6   |	3d70715b03e6    |	41 minutes ago  |	816MB   |
-|openmrscfldistrovmp    |	1.1.5   |	2d69615b03c5    |	2 days ago      |	816MB   |
+|openmrsvxnaid          |	1.1.6   |	3d70715b03e6    |	41 minutes ago  |	816MB   |
+|openmrsvxnaid          |	1.1.5   |	2d69615b03c5    |	2 days ago      |	816MB   |
 
-During update, the **INITIAL_STARTU**P property in the _.env_ file **must be false**.
+During update, the **INITIAL_STARTUP** property in the _.env_ file **must be false** - which already should be if the Initial Startup steps has been followed.
 
 Run following command to stop running the application and start a new version.
 
