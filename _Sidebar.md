@@ -36,6 +36,12 @@
 </details>
 
 <details>
+<summary>Vxnaid Roadmap</summary>
+
+* [[Vxnaid Roadmap|Vxnaid_roadmap]]
+</details>
+
+<details>
 <summary>Vxnaid Governance</summary>
 
 [[Vxnaid Governance|Vxnaid_Governance_Board]]
