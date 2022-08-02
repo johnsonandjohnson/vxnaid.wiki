@@ -90,7 +90,7 @@ The .env file contains configuration specific for each environment. The followin
 |BIOMETRIC_DB_PASSWORD  |	S3cretP4$$w0rd  |The password for the Biometric server user.   |	
 |BIOMETRIC_DB_FETCH_SIZE  |	1000   |	The JDBC statement fetch size to be used by Biometric module when reading Biometric database.  |
 
-### Initial Startup of the Connect for Life Application
+### Initial Startup of the Connect for Life™ Application
 
 Verify that:
 
