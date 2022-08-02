@@ -2,7 +2,7 @@
 
 ## Requirements
 
-The J&J Vxnaid™ backend application runs as a self-contained docker image with a connection to an external database.
+The Vxnaid™ backend application runs as a self-contained docker image with a connection to an external database.
 The installation requires:
 *	Running MySQL 5.7 server.
 *	General purpose server with Docker Engine and Docker Compose installed.
@@ -19,7 +19,7 @@ The installation requires:
 
 ## Preparation
 
-Before the installation of J&J Vxnaid™ backend application can happen, you need to obtain the J&J Vxnaid™ package. This can be found [here](https://github.com/johnsonandjohnson/openmrs-distro-vxnaid). You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources (link above).
+Before installation of the Vxnaid™ backend application can happen, you need to obtain the Vxnaid™ package. This can be found [here](https://github.com/johnsonandjohnson/openmrs-distro-vxnaid). You can either download the ready-made package which consists of a Docker image file, _docker-compose.run.yml_ configuration file and _.env_ file with example runtime configuration or you can build them by yourself using publicly available sources (link above).
 
 ### Building package
 
@@ -30,7 +30,7 @@ Building package requires Docker Engine and Docker Compose to be installed.
 
 ## Installation
 
-The J&J Vxnaid™ backend application is packaged as a Docker image. Together with an image file (tar.gz archive) a _docker-compose.run.yml_ file and _.env_ file are distributed.
+The Vxnaid™ backend application is packaged as a Docker image. Together with an image file (tar.gz archive) a _docker-compose.run.yml_ file and _.env_ file are distributed.
 
 ### Startup process
 
@@ -123,7 +123,7 @@ _docker restart cfl_web_1_
 
 ### Application update
 
-To update running application to the new version of J&J Vxnaid™ distribution you need the Docker image of the new version and new _docker-compose.run.yml_.
+To update the running application to the new version of the Vxnaid™ distribution, you need the Docker image of the new version and new _docker-compose.run.yml_.
 
 The image contains the new version of the application and the YML file contains configuration which tells Docker to use the new version.
 
