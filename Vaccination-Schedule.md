@@ -1,6 +1,8 @@
 # Manage Vaccination Schedule
 
-To access the “Manage Vaccination Schedule” page, you need to select the “Configure Metadata” and click the “Manage Vaccination Schedule” link in the “Vxnaid” section. 
+To access the “Manage Vaccination Schedule” page, you need to select the “Configure Metadata” and click the “Manage Vaccination Schedule” link in the “Vxnaid” section.
+
+Note: This page only applies to the operator app, not the CFL portal.
 
 [[/uploads/Vaccination-Schedule-1.png]]
 
