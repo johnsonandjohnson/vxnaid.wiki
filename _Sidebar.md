@@ -14,7 +14,7 @@
 <summary>Admin Configuration Platform</summary>
 
 * [[Address Metadata|Address-Metadata]]
-* [[Configuration Page|Configuration-Page]]
+* [[Manage Configuration|Configuration-Page]]
 * [[Notification Templates|Notification-Template]]
 * [[Notification Configuration|Notification-Configuration]]
 * [[Regimens|Regimens]]
