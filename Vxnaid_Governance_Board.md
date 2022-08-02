@@ -12,8 +12,8 @@ Sponsor of the project and end responsible for the budget. The sponsor will at a
 **Vxnaid™ Product Owner***
 Owner of the Vxnaid™ solution. Determines priorities for the Vxnaid™ related changes and is the ultimate decision maker.
 
-**Connect for Life Product Owner***
-Owner of the Connect for Life back-end and will contribute to the decision making process and any potential dependencies on the Connect for Life roadmap and priorities.
+**Connect for Life™ Product Owner***
+Owner of the Connect for Life™ back-end and will contribute to the decision making process and any potential dependencies on the Connect for Life™ roadmap and priorities.
 
 **IT Project Owner****
 Overall owner of the IT solution contribute to the decision making process related to the Vxnaid™ and Connect for Life™ product and will be responsible for leading the Governance meetings.
