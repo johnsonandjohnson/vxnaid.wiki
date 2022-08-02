@@ -1,22 +1,22 @@
-# Vxnaid Governance Board
+# Vxnaid™ Governance Board
 
-This page describes the Vxnaid Governance Board, its members and process.
+This page describes the Vxnaid™ Governance Board, its members and process.
 
-# 1 Vxnaid Governance Board members
+# 1 Vxnaid™ Governance Board members
 
 The governance board will consists out of the following members:
 
 **Sponsor**
 Sponsor of the project and end responsible for the budget. The sponsor will at a minimum be informed.
 
-**Vxnaid Product Owner***
-Owner of the Vxnaid solution. Determines priorities for the Vxnaid related changes and is the ultimate decision maker.
+**Vxnaid™ Product Owner***
+Owner of the Vxnaid™ solution. Determines priorities for the Vxnaid™ related changes and is the ultimate decision maker.
 
 **Connect for Life Product Owner***
 Owner of the Connect for Life back-end and will contribute to the decision making process and any potential dependencies on the Connect for Life roadmap and priorities.
 
 **IT Project Owner****
-Overall owner of the IT solution contribute to the decision making process related to the Vxnaid and Connect for Life product and will be responsible for leading the Governance meetings.
+Overall owner of the IT solution contribute to the decision making process related to the Vxnaid™ and Connect for Life™ product and will be responsible for leading the Governance meetings.
 
 **Technical Lead****
 Responsible for providing technical input on effort, complexities and feasibilities of the requested changes.
@@ -32,7 +32,7 @@ Members that will be included in the Governance meeting on an ad-hoc basis if re
 
 # 2 Intake process
 
-New requests, reporting of bugs, etc. from external implementers/users will be done via the Vxnaid project on Github under the ’Issues’ reporting tab.
+New requests, reporting of bugs, etc. from external implementers/users will be done via the Vxnaid™ project on Github under the ’Issues’ reporting tab.
 Requests, bug reportings, etc. will be processed on a weekly basis and aknowledged to the reporter.
 
 # 3 Prioritization
