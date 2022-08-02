@@ -13,13 +13,13 @@
 <details>
 <summary>Admin Configuration Platform</summary>
 
-* [[Address Metadata|Address-Metadata]]
+* [[Manage Address Metadata|Address-Metadata]]
 * [[Manage Configuration|Configuration-Page]]
-* [[Notification Templates|Notification-Template]]
-* [[Notification Configuration|Notification-Configuration]]
-* [[Regimens|Regimens]]
-* [[Translations|Translations]]
-* [[Vaccination Schedule|Vaccination-Schedule]]
+* [[Manage Notification Templates|Notification-Template]]
+* [[Manage Notification Configuration|Notification-Configuration]]
+* [[Manage Regimens|Regimens]]
+* [[Manage Translations|Translations]]
+* [[Manage Vaccination Schedule|Vaccination-Schedule]]
 </details>
 
 <details>
