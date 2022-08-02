@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The J&J Vxnaid™ application is a stand-alone application build by J&J which functions as an independent platform for the identification of patients and the logging of vaccine administrations and follow-ups via calls, sms and WhatsApp messages and can be used and managed by external parties.
+The Vxnaid™ application is a stand-alone application build by J&J which functions as an independent platform for the identification of patients and the logging of vaccine administrations and follow-ups via calls, sms and WhatsApp messages and can be used and managed by external parties.
 
 The main components of the application are:
 *	Android tablet application for operator
