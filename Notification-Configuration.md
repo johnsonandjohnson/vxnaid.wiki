@@ -1,4 +1,4 @@
-# Manage Notifications Configuration
+# Manage Notification Configuration
 
 The “Manage Notification Configuration” page allows you to configure call and SMS/Whatsapp providers and schedule the time window that the message should be sent to the patients for each country.
 
