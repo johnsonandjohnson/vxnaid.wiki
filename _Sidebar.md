@@ -13,7 +13,7 @@
 <details>
 <summary>Admin Configuration Platform</summary>
 
-* [[Manage Address Metadata|Address-Metadata]]
+* [[Manage Address Data|Address-Metadata]]
 * [[Manage Configuration|Configuration-Page]]
 * [[Manage Notification Templates|Notification-Template]]
 * [[Manage Notification Configuration|Notification-Configuration]]
