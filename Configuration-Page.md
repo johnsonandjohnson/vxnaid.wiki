@@ -1,6 +1,8 @@
 # Manage Configuration
 
-To access the “Manage Configuration” page, you need to select the “Configure Metadata” and click the “Manage Configuration” link in the “Vxnaid” section. 
+To access the “Manage Configuration” page, you need to select the “Configure Metadata” and click the “Manage Configuration” link in the “Vxnaid” section.
+
+Note: This page only applies to the operator app, not the CFL portal.
 
 [[/uploads/Configuration-1.png]]
 
