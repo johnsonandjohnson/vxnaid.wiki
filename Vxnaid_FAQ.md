@@ -1,4 +1,4 @@
-1.	The app is not responding
+1.	The app is not responding \n
 When the app is not responding, close the app, remove it from recent apps and relaunch it again.
 2.	Sync issues are shown
 Logout by selecting the exit icon on the top right
