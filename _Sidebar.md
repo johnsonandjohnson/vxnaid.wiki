@@ -33,6 +33,8 @@
 * [[Match participant|UserMan-Match-Participant]]
 * [[Record visit purpose|UserMan-Record_Visit-Purpose]]
 * [[Report issues|UserMan-Report-Issues]]
+* [[Offline Functionality|Offline-Functionality]]
+
 </details>
 
 <details>
