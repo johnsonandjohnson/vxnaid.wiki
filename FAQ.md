@@ -2,3 +2,4 @@
 
 * [[What to do if my app is not responding? | Technical-Manuals-What-to-do-if-my-app-is-not-responding]]
 * [[What to do if Iris scanner doesn’t work?| Technical-Manuals-What-to-do-if-Iris-scanner-doesn’t-work]]
+* [[What to do if sync issues are shown? | Technical-Manuals-What-to-do-if-sync-issues-are-shown?]]
