@@ -7,3 +7,5 @@
 * [[How to create a user? |Technical-Manuals-How-to-create-a-user?]]
 * [[What to do if server is down during setup? |Technical-Manuals-What-to-do-if-server-is-down-during-setup?]]
 * [[What to do if ID cannot be entered? | Technical-Manuals-ID-cannot-be-entered? ]]
+* [[Why is my patient not found during matching? | Technical-Manuals-Why-is-my-patient-not-found-during-matching?]]
+* [[How to change a patient after registration? | Technical-Manuals-How-to-change-a-patient-after-registration]]
