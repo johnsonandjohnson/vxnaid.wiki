@@ -10,3 +10,7 @@
 * [[Why is my patient not found during matching? | Technical-Manuals-Why-is-my-patient-not-found-during-matching?]]
 * [[How to change a patient details after registration? | Technical-Manuals-How-to-change-a-patient-after-registration]]
 * [[What to do in case camera is not working? | Technical-Manuals-What-to-do-in-case-camera-is-not-working?]]
+* [[What to do If there is no data in the address hierarchy? |Technical-Manuals-What-to-do-If-there-is-no-data-in-the-address-hierarchy?]]
+* [[What to do if I’m unable to enter the phone number? |Technical-Manuals-What-to-do-if-I’m-unable-to-enter-the-phone-number?]]
+* [[What to do if visit data is not visible on the vaccine page? |Technical-Manuals-What-to-do-if-visit-data-is-not-visible-on-the-vaccine-page?]]
+* [[Why can't I skip a matching criteria? |Technical-Manuals-Why-can't-I-skip-a-matching-criteria?]]
