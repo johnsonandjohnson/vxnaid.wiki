@@ -6,6 +6,7 @@
 * [[What to do if licenses cannot be activated? | Technical-Manuals-What-to-do-if-licenses-cannot-be-activated?]]
 * [[How to create a user? |Technical-Manuals-How-to-create-a-user?]]
 * [[What to do if server is down during setup? |Technical-Manuals-What-to-do-if-server-is-down-during-setup?]]
+* [[Why does my patient has a suffix to the id I entered? | Technical-Manuals-Why-does-my-patient-has-a-suffix-to-the-id-I-entered?]]
 * [[What to do if ID cannot be entered? | Technical-Manuals-ID-cannot-be-entered? ]]
 * [[Why is my patient not found during matching? | Technical-Manuals-Why-is-my-patient-not-found-during-matching?]]
 * [[How to change a patient details after registration? | Technical-Manuals-How-to-change-a-patient-after-registration]]
