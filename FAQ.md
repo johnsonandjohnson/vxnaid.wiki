@@ -9,3 +9,4 @@
 * [[What to do if ID cannot be entered? | Technical-Manuals-ID-cannot-be-entered? ]]
 * [[Why is my patient not found during matching? | Technical-Manuals-Why-is-my-patient-not-found-during-matching?]]
 * [[How to change a patient details after registration? | Technical-Manuals-How-to-change-a-patient-after-registration]]
+* [[What to do in case camera is not working? | Technical-Manuals-What-to-do-in-case-camera-is-not-working?]]
