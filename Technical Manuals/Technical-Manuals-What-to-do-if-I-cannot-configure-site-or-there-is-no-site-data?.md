@@ -1,0 +1,2 @@
+# What to do if I cannot configure site or there is no site data?
+If the site data is empty or cannot be configured, kindly resync the data again. If the issue still persists, kindly contact the site coordinator / syncadmin.
