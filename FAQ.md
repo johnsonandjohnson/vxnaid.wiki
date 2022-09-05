@@ -11,6 +11,7 @@
 * [[What to do if ID cannot be entered? | Technical-Manuals-ID-cannot-be-entered? ]]
 * [[Why is my patient not found during matching? | Technical-Manuals-Why-is-my-patient-not-found-during-matching?]]
 * [[How to change a patient details after registration? | Technical-Manuals-How-to-change-a-patient-after-registration]]
+* [[How to solve issues with the syncadmin account?| Technical-Manuals-How-to-solve-issues-with-the-syncadmin-account?]]
 * [[What to do in case camera is not working? | Technical-Manuals-What-to-do-in-case-camera-is-not-working?]]
 * [[What to do If there is no data in the address hierarchy? |Technical-Manuals-What-to-do-If-there-is-no-data-in-the-address-hierarchy?]]
 * [[What to do if I’m unable to enter the phone number? |Technical-Manuals-What-to-do-if-I’m-unable-to-enter-the-phone-number?]]
