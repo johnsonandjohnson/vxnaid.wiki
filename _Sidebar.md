@@ -53,5 +53,5 @@
 <summary>Vxnaid™ FAQ</summary>
 
 
-*[[Vxnaid™ FAQ| FAQ]]
+* [[Vxnaid™ FAQ| FAQ]]
 </details>
