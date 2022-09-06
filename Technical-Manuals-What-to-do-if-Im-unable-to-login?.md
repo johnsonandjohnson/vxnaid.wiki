@@ -6,5 +6,7 @@ If you are unable to login, check for the below scenarios,
 If so, that could be why you're experiencing troubles. When a username and password is copied, extra spaces may be included and inserted as part of the login credentials.
 
 * Are you relying on your browser to enter your password using stored information? 
- Check whether the updated passwords are stored and try entering again.
-* 
+ If so, check whether the updated passwords are stored and try entering again.
+
+* Account locked?, 
+ Check whether if the account got locked due to unsuccessful login attempts and try resetting the password.
