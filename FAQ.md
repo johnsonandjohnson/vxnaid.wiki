@@ -17,7 +17,7 @@
 * [[What to do if I’m unable to enter the phone number? |Technical-Manuals-What-to-do-if-I’m-unable-to-enter-the-phone-number?]]
 * [[What to do if visit data is not visible on the vaccine page? |Technical-Manuals-What-to-do-if-visit-data-is-not-visible-on-the-vaccine-page?]]
 * [[What to do if Im unable to login? | Technical-Manuals-What-to-do-if-Im-unable-to-login?]]
-* [[What to do if peer to peer transfer not working | Technical-Manuals-What-to-do-if-peer-to-peer-transfer-not-working]]
+* [[What to do if peer to peer transfer not working ? | Technical-Manuals-What-to-do-if-peer-to-peer-transfer-not-working]]
 * [[Why can't I skip a matching criteria? |Technical-Manuals-Why-can't-I-skip-a-matching-criteria?]]
 * [[Why do I need to match in this specific order? |Technical-Manuals-Why-do-I-need-to-match-in-this-specific-order?]]
 * [[What to do if I cannot configure site or there is no site data? |Technical-Manuals-What-to-do-if-I-cannot-configure-site-or-there-is-no-site-data?]]
