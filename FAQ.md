@@ -3,6 +3,7 @@
 * [[What to do if my app is not responding? | Technical-Manuals-What-to-do-if-my-app-is-not-responding]]
 * [[What to do if Iris scanner doesn’t work?| Technical-Manuals-What-to-do-if-Iris-scanner-doesn’t-work]]
 * [[What to do if sync issues are shown? | Technical-Manuals-What-to-do-if-sync-issues-are-shown?]]
+* [[How to report an issue? | Techincal-Manuals-How-to-report-an-issue?]]
 * [[What to do if licenses cannot be activated? | Technical-Manuals-What-to-do-if-licenses-cannot-be-activated?]]
 * [[What to do if server is down during setup? |Technical-Manuals-What-to-do-if-server-is-down-during-setup?]]
 * [[Why does my patient has a suffix to the id I entered? | Technical-Manuals-Why-does-my-patient-has-a-suffix-to-the-id-I-entered?]]
