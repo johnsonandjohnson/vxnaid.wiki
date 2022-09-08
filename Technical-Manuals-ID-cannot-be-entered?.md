@@ -1,4 +1,7 @@
-# What to do if ID cannot be entered
+# What to do if the entered ID is not accepted
 
-<p>If you are unable to enter the ID, kindly check for any trail spaces entered and remove them.<p>
-<p>If the issue still persists, kindly check with site cordinator for the right regex pattern configuration <p>
+If the ID you entered is not accepted and you cannot press Submit, check for any trailing spaces entered and remove them.
+
+If the issue still persists, request your administrator to provide the required format of the ID.
+
+[[Return to FAQ | FAQ]]
