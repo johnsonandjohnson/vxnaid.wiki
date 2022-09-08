@@ -43,10 +43,8 @@ The backend system to connect to can be configured from the settings in the logi
 
 ### Configuring the Iris Scan License
 
-The iris scan functionality requires a Neurotechnology 'IrisExtractor' license. Currently, the app expects an internet license file with the .lic extension to be placed on the SD-card in the directory: 
+The iris scan functionality requires a Neurotechnology 'IrisExtractor' license. This license is configured in the backend and will be activated by clicking on the "Activate" button.
 
-/Android/data/com.jnj.vaccinetracker/files/Licenses
 
-In a future revision, the application will receive the license key directly from the backend server.
 
 
