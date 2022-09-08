@@ -1,3 +1,5 @@
-# How to change a patient details after registration
+# How to change a participant's details after registration?
 
-If a patient details needs to be changed after registration, the user needs to contact the site cordinator/ syncadmin. The admin will make the make the changes required in the system.
+If a participant's details needs to be changed after registration, the user needs to contact the administrator. The administrator can make the required changes in the backend application (Connect for Life™).
+
+[[Return to FAQ | FAQ]]
