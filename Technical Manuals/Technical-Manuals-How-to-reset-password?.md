@@ -1,4 +1,3 @@
-# How to reset password?
+# How to reset the password for the operator?
 
-<p>The users can reset the password by following the below link,<p>
-<p>[[Resetting User Passwords | https://wiki.openmrs.org/display/docs/Administering+Users#AdministeringUsers-ResettingUserPasswords]]<p>
+Operators cannot reset their password. Contact the administrator for this. He can follow the guidelines described [here](|) https://wiki.openmrs.org/display/docs/Administering+Users#AdministeringUsers-ResettingUserPasswords)
