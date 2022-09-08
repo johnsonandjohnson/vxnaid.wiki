@@ -1,3 +1,5 @@
-# How to solve issues with the syncadmin account ?
+# How to solve issues with the syncadmin account?
 
-For any issues with syncadmin account, the user may need to contact the system admin.
+For any issues with the syncadmin account, the operator should contact the administrator.
+
+[[Return to FAQ | FAQ]]
