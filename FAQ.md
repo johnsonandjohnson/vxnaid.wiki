@@ -21,6 +21,6 @@
 * [[What to do if peer to peer transfer is not working?|Technical-Manuals-What-to-do-if-peer-to-peer-transfer-not-working]]
 * [[Why can't I skip a matching criteria?|Technical-Manuals-Why-can't-I-skip-a-matching-criteria?]]
 * [[Why do I need to match in this specific order?|Technical-Manuals-Why-do-I-need-to-match-in-this-specific-order?]]
-* [[What to do if I cannot configure site or there is no site data?|Technical-Manuals-What-to-do-if-I-cannot-configure-site-or-there-is-no-site-data?]]
+* [[What to do if I don't see any site data?|Technical-Manuals-What-to-do-if-I-cannot-configure-site-or-there-is-no-site-data?]]
 * [[Why is my iris scan not accepted?|Technical-Manuals-Why-is-my-iris-scan-not-accepted?]]
 * [[Why does the camera not recognize my barcode?|Technical-Manuals-Why-does-camera-not-recognize-my-barcode?]]
