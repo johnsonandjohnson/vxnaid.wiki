@@ -1,4 +1,5 @@
-# How to create a user?
+# How to create a new operator?
 
-<p>New user can be created by following the below link <p>
-<p>[[User Accounts and Roles| http://10.157.86.232:8080/wiki/Admin/Admin-Managing-User-Accounts-and-Roles.md]]<p>
+Only the administrator can create a new operator. For instructions see [[User Accounts And Roles|Admin-Managing-User-Accounts-and-Roles]].
+
+[[Return to FAQ | FAQ]]
