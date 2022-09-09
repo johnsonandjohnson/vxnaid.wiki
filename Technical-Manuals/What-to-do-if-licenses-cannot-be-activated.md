@@ -8,6 +8,8 @@ To force close the app,
 * Once the app gets force stopped, reopen again. 
 * Login with syncadmin credentials
 * On the Setup screen click on the "Activate" button to activate.
+ 
+[[ /uploads/License.png]]
 
 If the issue still persists, contact your administrator. 
 
