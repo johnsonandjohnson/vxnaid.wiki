@@ -43,8 +43,15 @@ The backend system to connect to can be configured from the settings in the logi
 
 ### Configuring the Iris Scan License
 
-The iris scan functionality requires a Neurotechnology 'IrisExtractor' license. This license is configured in the backend and will be activated by clicking on the "Activate" button.
+The iris scan functionality requires a Neurotechnology 'IrisExtractor' license. 
+This license is configured in the backend. In the menu select "Manage Biometric Licenses"
 
 
+[[/uploads/SetUpMenu.png]]
+
+
+Click on the "Activate" button to activate the license.
+
+[[ /uploads/License.png]]
 
 
