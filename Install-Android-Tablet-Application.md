@@ -30,16 +30,14 @@ The APK is not available from the Google Play Store and will need to be manually
 
 ## Configuring the backend URL
 
-The backend system to connect to can be configured from the settings in the login screen of the app. This allows you to distribute the same application .apk file for multiple deployments that connect to different backend systems.
+The backend system to connect to can be configured from the login screen of the app. This allows you to distribute the same application .apk file for multiple deployments that connect to different backend systems.
 
-1.	On the login screen, tap the settings icon in the top-right.
 
-[[/uploads/AdminSetup-1.png]]
-[[/uploads/AdminSetup-2.png]]
 
-2.	In the backend URL field, enter the URL for the backend server to connect to. This value will be stored and thus only needs to be configured once. If you tap the reset icon to the right of this field, it will be reset to the default value configured in the source code.
+[[/uploads/Login.png]]
 
-[[/uploads/AdminSetup-3.png]]
+In the backend URL field, enter the URL for the backend server to connect to. This value will be stored and thus only needs to be configured once.
+
 
 ### Configuring the Iris Scan License
 
