@@ -9,7 +9,6 @@
 * [[Install Android Tablet Application|Install-Android-Tablet-Application]]
 </details>
 
-
 <details>
 <summary>Admin Configuration Platform</summary>
 
@@ -51,7 +50,6 @@
 
 <details>
 <summary>Vxnaid™ FAQ</summary>
-
 
 * [[Vxnaid™ FAQ| FAQ]]
 </details>
