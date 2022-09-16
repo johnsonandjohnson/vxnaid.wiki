@@ -25,10 +25,12 @@ The main components of the application are:
 
 # Structure of wiki #
 
-The wiki is structured in these categories:
-* Set up the platform [SetUp Platform](https://github.com/johnsonandjohnson/vxnaid/wiki/Architecture)
-* Configure the platform for the specifications of the campaign you want to support [Configuration](https://github.com/johnsonandjohnson/vxnaid/wiki/Configuration-Page)
-* Train end users and user experience [UserManual](https://github.com/johnsonandjohnson/vxnaid/wiki/UserMan-Application-Workflow)
-* Managment of requested changes or issues [Governance](https://github.com/johnsonandjohnson/vxnaid/wiki/Vxnaid_Governance_Board) 
+This wiki is structured in these categories:
+* [[Setup|Architecture]] the platform
+* [[Configure|Configuration-Page]] the platform for the specifications of the campaign you want to support
+* [[Train|UserMan-Application-Workflow]] end users
+* [[Discover|Vxnaid_roadmap]] future features
+* [[Handling|Vxnaid_Governance_Board]] changes or issues
+* [[Find out|FAQ]] FAQ
 
 
