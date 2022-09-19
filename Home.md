@@ -1,5 +1,5 @@
-# **Vxnaid®**
-Vxnaid® is a digital platform developed by Johnson & Johnson Global Public Health and partners. The platform supports correct vaccine administration & efficient vaccination campaigns. Vxnaid® is composed of three pillars.
+# **Vxnaid™**
+Vxnaid™ is a digital platform developed by Johnson & Johnson Global Public Health and partners. The platform supports correct vaccine administration & efficient vaccination campaigns. Vxnaid™ is composed of three pillars.
 
 ## **Pillar 1**
 An identification component to ensure vaccinees are correctly identified at each clinic visit. The basis for vaccination can range from a simple manual entry of a unique identifier, QR or barcode scanning from a national ID card or vaccination card, or biometrics based on iris scanning or a combination of the aforementioned options.
@@ -13,7 +13,7 @@ A dashboard of reports comes with the platform that allows for almost real-time 
 
 The engagement modality of the platform uses basic phone technology to reach the targeted vaccinees with SMS/WhatsApp/voice messages in the preferred local language to recall persons for their appointments. This same function can be used to share other practical information about the campaign and ensure correct information and education of the community. There is a possibility to send ad hoc messages that were not foreseen up front of the campaign design.
 
-The vxnaid® application itself is a stand-alone application built by J&J.
+The vxnaid™ application itself is a stand-alone application built by J&J.
 
 The main components of the application are:
 * Tablet Application for Operator
