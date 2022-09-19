@@ -31,6 +31,6 @@ This wiki is structured in these categories:
 * [[Train|UserMan-Application-Workflow]] end users
 * [[Discover|Vxnaid_roadmap]] future features
 * [[Handling|Vxnaid_Governance_Board]] changes or issues
-* [[Find out|FAQ]] FAQ
+* [[Find out|FAQ]] about FAQ
 
 
