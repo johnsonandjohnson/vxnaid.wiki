@@ -1,7 +1,9 @@
 [Home](./Home)
 
+**ADMIN GUIDE**
+
 <details>
-<summary>Admin Platform Setup</summary>
+<summary>Setup</summary>
 
 * [[Architecture|Architecture]]
 * [[Install Iris Scan System|Install-Iris-Scan-System]]
@@ -10,16 +12,18 @@
 </details>
 
 <details>
-<summary>Admin Configuration Platform</summary>
+<summary>Configuration</summary>
 
-* [[Manage Address Data|Address-Metadata]]
-* [[Manage Configuration|Configuration-Page]]
-* [[Manage Notification Templates|Notification-Template]]
-* [[Manage Notification Configuration|Notification-Configuration]]
-* [[Manage Regimens|Regimens]]
-* [[Manage Translations|Translations]]
-* [[Manage Vaccination Schedule|Vaccination-Schedule]]
+* [[Main Configuration|Configuration-Page]]
+* [[Regimens|Regimens]]
+* [[Vaccination Schedule|Vaccination-Schedule]]
+* [[Address Data|Address-Metadata]]
+* [[Notifications|Notification-Configuration]]
+* [[Notification Templates|Notification-Template]]
+* [[Translations|Translations]]
 </details>
+
+**USER GUIDE**
 
 <details>
 <summary>User Manual</summary>
@@ -28,28 +32,29 @@
 * [[Login/Logout|UserMan-Login-Logout]]
 * [[Homepage|UserMan-Homepage]]
 * [[Identify participant|UserMan-Identify-Participant]]
-* [[Register participant|UserMan-Register-Participant]]
 * [[Match participant|UserMan-Match-Participant]]
+* [[Register participant|UserMan-Register-Participant]]
 * [[Record visit purpose|UserMan-Record_Visit-Purpose]]
-* [[Report issues|UserMan-Report-Issues]]
 * [[Offline Functionality|Offline-Functionality]]
+* [[Report issues|UserMan-Report-Issues]]
+</details>
 
+**VXNAID™ GUIDE**
+
+<details>
+<summary>Roadmap</summary>
+
+* [[Roadmap|Vxnaid_roadmap]]
 </details>
 
 <details>
-<summary>Vxnaid™ Roadmap</summary>
+<summary>Governance</summary>
 
-* [[Vxnaid™ Roadmap|Vxnaid_roadmap]]
+* [[Governance|Vxnaid_Governance_Board]]
 </details>
 
 <details>
-<summary>Vxnaid™ Governance</summary>
+<summary>FAQ</summary>
 
-* [[Vxnaid™ Governance|Vxnaid_Governance_Board]]
-</details>
-
-<details>
-<summary>Vxnaid™ FAQ</summary>
-
-* [[Vxnaid™ FAQ| FAQ]]
+* [[FAQ| FAQ]]
 </details>
