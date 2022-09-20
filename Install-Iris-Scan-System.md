@@ -8,9 +8,9 @@ The NServer requires activation of NServer and IrisMatcher licenses.
 
 ### Requirements
 
-*	The running MySQL 5.7 database server is required. 
-*	The database server must be accessible from server where the NServer application is going to be installed. 
-*	The database server can be shared with OpenMRS backend application database server.
+* The running MySQL 5.7 database server is required. 
+* The database server must be accessible from the server where the NServer application is going to be installed. 
+* The database server can be shared with the OpenMRS backend application database server.
 
 ### Configuration
 
@@ -61,7 +61,7 @@ CREATE INDEX index_dbid
 
 ## NServer Application Installation
 
-The following steps describe how to obtain, configure and start NServer application on a destination server. The destination server must run any 64-bit Linux distribution.
+The following steps describe how to obtain, configure and start the NServer application on a destination server. The destination server must run any 64-bit Linux distribution.
 
 1.	Download the Neurotechnology licensed SDK and upload to the server where you want to install Iris NServer.
 
@@ -70,7 +70,7 @@ The following steps describe how to obtain, configure and start NServer applicat
     
 
 3.	Internet License Setup
-    1.	Upload the NServer and IrisMatcher licenses to the server, save them in known and safe path.
+    1.	Upload the NServer and IrisMatcher licenses to the server, save them in a known and safe path.
         1.	Example location: _/opt/Neurotec_Biometric/Licenses_
     2.	Create or modify _pgd.conf_ file with NServer configuration. The mode has to be set to _server_ . All license files have to be configured in the file.
         1.	Example file content: <br>
@@ -80,7 +80,7 @@ The following steps describe how to obtain, configure and start NServer applicat
     3.	Activate the NServer licenses by executing activation shell script file with start argument:
         1.	Note that the following script will access _pserver.neurotechnology.com_ host using both TCP and UDP protocols on port 80. This **must** be possible. If needed, configure any firewall accordingly.
         2.	_Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/Activation/run_pgd.sh start_
-    4.	Configure environment variables in the host system for the NServer. NServer uses native libraries for their APIs to work. Set the library path, host name and ports as showed below. The default admin port is “24932” and the default Client port “25452”. You can use any port but it must be ensured that they are open for the OpenMRS backend system.
+    4.	Configure environment variables in the host system for the NServer. NServer uses native libraries for their APIs to work. Set the library path, host name and ports as showed below. The default admin port is “24932” and the default client port is “25452”. You can use any port, but it must be ensured that they are open for the OpenMRS backend system.
         1.	We advise to modify _/etc/profile_ file and add the variables at the end. <br>
         2.	Example file content: <br>
         _export <br>
@@ -141,5 +141,3 @@ The following steps describe how to obtain, configure and start NServer applicat
         _Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/NServer/run_Nserver.ODBC.sh &_
     7.	Verify the startup by checking the log file: 
        _Neurotec_Biometric_10_0_SDK/Bin/Linux_x86_64/NServer/NServer.log_
-
-
