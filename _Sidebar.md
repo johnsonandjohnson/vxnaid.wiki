@@ -39,22 +39,8 @@
 * [[Report issues|UserMan-Report-Issues]]
 </details>
 
-**VXNAID™ GUIDE**
-
-<details>
-<summary>Roadmap</summary>
+**VXNAID™ INFO**
 
 * [[Roadmap|Vxnaid_roadmap]]
-</details>
-
-<details>
-<summary>Governance</summary>
-
 * [[Governance|Vxnaid_Governance_Board]]
-</details>
-
-<details>
-<summary>FAQ</summary>
-
-* [[FAQ| FAQ]]
-</details>
+* [[FAQ|FAQ]]
