@@ -1,7 +1,5 @@
 [Home](./Home)
 
-**ADMIN GUIDE**
-
 <details>
 <summary>Setup</summary>
 
@@ -23,8 +21,6 @@
 * [[Translations|Translations]]
 </details>
 
-**USER GUIDE**
-
 <details>
 <summary>User Manual</summary>
 
@@ -39,8 +35,10 @@
 * [[Report issues|UserMan-Report-Issues]]
 </details>
 
-**VXNAID™ INFO**
+<details>
+<summary>Vxnaid™ Info</summary>
 
 * [[Roadmap|Vxnaid_roadmap]]
 * [[Governance|Vxnaid_Governance_Board]]
 * [[FAQ|FAQ]]
+</details>
