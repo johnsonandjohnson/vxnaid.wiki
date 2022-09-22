@@ -2,6 +2,7 @@
 
 ## Table of contents
 
+* [Introduction](#introduction)
 * [Manage Configuration](#manage-configuration)
     * [Sync Scope](#sync-scope)
     * [Operator Credentials Offline Retention Time](#operator-credentials-offline-retention-time)
