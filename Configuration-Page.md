@@ -1,4 +1,4 @@
-# Manage Configuration
+# Main Configuration
 
 ## Table of contents
 
