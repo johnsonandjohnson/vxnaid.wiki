@@ -92,7 +92,7 @@ Defines if the operator is allowed to manually enter a participant ID.
 
 ### Participant ID Regex
 
-Defines the format of the participant ID as a [regex](#https://en.wikipedia.org/wiki/Regular_expression). When the participant ID is entered, anywhere in the app, it will be checked against this regex format.
+Defines the format of the participant ID as a [regex](https://en.wikipedia.org/wiki/Regular_expression). When the participant ID is entered, anywhere in the app, it will be checked against this regex format.
 
 [[/uploads/Configuration-13.png]]
 
