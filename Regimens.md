@@ -1,4 +1,4 @@
-# Manage Regimens
+# Regimens
 
 ## Table of contents
 
