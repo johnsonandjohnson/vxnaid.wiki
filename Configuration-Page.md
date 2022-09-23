@@ -22,31 +22,29 @@
 
 To access the “Manage Configuration” page, you need to select the “Configure Metadata” and click the “Manage Configuration” link in the “Vxnaid” section.
 
-**Note:** This page only affects the operator app, not the CFL portal.
-
 [[/uploads/Configuration-1.png]]
 
 [[/uploads/Configuration-2.png]]
 
 ## Manage Configuration
 
-This page consists of the following sections: 
+This page only affects the frontend application. It will not have any impact on the backend application in any way.
 
 ### Sync Scope
 
-Defines if the tablet will sync data for the specific site, cluster or the whole country (depends on the size of the study).
+Defines if the frontend application will sync data for the specific site, cluster or the whole country (depends on the size of the study).
 
 [[/uploads/Configuration-3.png]]
 
 ### Operator Credentials Offline Retention Time
 
-Duration for which the operator credentials will be stored on the local tablet while offline. Once this expires, the operator needs to be online to log in again.
+Defines the duration in which the operator can use it's credentials in the frontend application while being offline. Once this expires, the operator needs to be online to log in again.
 
 [[/uploads/Configuration-4.png]]
 
 ### Operator Session Timeout
 
-Duration for which an operator session is active. After this time, the operator is requested to log in again.
+Defines the duration in which the operator session is active. After this time, the operator is requested to log in again.
 
 [[/uploads/Configuration-5.png]]
 
@@ -60,7 +58,7 @@ To add a new manufacturer, select the “+” icon. To erase one of the manufact
 
 ### Regimen
 
-Define all available dosing regimens. The expected manufacturer for each dose should be listed. All regimens must be configured on the [[Manage Vaccination Schedule|vaccination-schedule]] page.
+Defines all available dosing regimens. The expected manufacturer for each dose should be listed. All regimens must be configured on the [[Manage Vaccination Schedule|vaccination-schedule]] page.
 
 **Note:** The regimens that are already in use cannot be removed from the list. 
 
@@ -70,43 +68,43 @@ Define all available dosing regimens. The expected manufacturer for each dose sh
 
 ### Overruling Prescribed Manufacturer
 
-Indicate whether the operator is allowed to administer a vaccine from a different manufacturer than is specified in the regimen. 
+Defines whether the operator is allowed to administer a vaccine from a different manufacturer than is specified in the applicable regimen.
 
 [[/uploads/Configuration-9.png]]
 
 ### Languages
 
-Possible languages in which participants can receive their messages from the application.
+Defines the possible languages in which participants can receive their messages from the application.
 
 [[/uploads/Configuration-10.png]]
 
 ### Identification Steps
 
-Methods used to identify the participants. Order can be changed by selecting “up” and “down” arrows, as well as whether the step is mandatory for all participants.
+Defines the methods which can be used to identify the participants. The order can be changed by selecting the “up” and “down” arrows and each method can be defined as a mandatory step.
 
 [[/uploads/Configuration-11.png]]
 
 ### Manual Participant ID Entry
 
-Indicate whether the operator is allowed to manually enter a participant ID.
+Defines if the operator is allowed to manually enter a participant ID.
 
 [[/uploads/Configuration-12.png]]
 
 ### Participant ID Regex
 
-The format of the manual entered participant ID anywhere in the app entered by the operator will be checked against the regex format defined in this field. 
+Defines the format of the participant ID as a [regex](#https://en.wikipedia.org/wiki/Regular_expression). When the participant ID is entered, anywhere in the app, it will be checked against this regex format.
 
 [[/uploads/Configuration-13.png]]
 
 ### Iris Quality Threshold Score
 
-Minimum iris quality (in percent) to accept when performing an iris scan. An operator will be asked to rescan the iris if below this quality.
+Defines the minimum iris quality (in percent) to accept when performing an iris scan. The operator will be asked to rescan the iris if the quality of the scan is below this threshold.
 
 [[/uploads/Configuration-14.png]]
 
 ### Address Hierarchy
 
-Provides the different address hierarchy levels per country.
+Defines the different address hierarchy levels per country.
 
 [[/uploads/Configuration-15.png]]
 
