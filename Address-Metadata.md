@@ -3,12 +3,12 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Upload Address Data](#upload_address_data)
-* [Rejected File](#rejected_file)
-* [Accepted File](#accepted_file)
-* [Confirmation Message](#confirmation_message)
-* [Upload Failed](#upload_failed)
-* [Upload Successfull](#upload_successfull)
+* [Upload Address Data](#upload-address-data)
+* [Rejected File](#rejected-file)
+* [Accepted File](#accepted-file)
+* [Confirmation Message](#confirmation-message)
+* [Upload Failed](#upload-failed)
+* [Upload Successfull](#upload-successfull)
 
 ## Introduction
 
