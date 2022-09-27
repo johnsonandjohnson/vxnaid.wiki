@@ -1,5 +1,16 @@
 # Manage Notification Templates
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Injected Services](#injected-services)
+* [Default Templates](#default-semplates)
+* [Custom Templates](#custom-templates)
+* [Delete Custom Templates](#delete-custom-templates)
+* [Save Notification Template](#save-notification-template)
+
+## Introduction
+
 This page allows you to configure Velocity Templates - define the content of built-in SMS and Whatsapp messages that will be sent to the patients. Check [here](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/User-Modules/User-Messages.md) t read more on messages functionalities.
 
 To access the “Manage Notification Templates” page, you need to select the “Configure Metadata” and click the "Manage Notification Templates" link in the "CFL" section.
