@@ -32,7 +32,7 @@ Select a country from the dropdown list.
 
 Provide settings for SMS or Whatsapp by selecting a provider from the dropdown list. To enable or disable the applicable notification type, click the “On/off” toggle next to the desired type.
 
-To read more on how to set up a provider, go to [Call Flows Providers](https://github.com/ConnectForLife/cfl-distribution/wiki/Call-Flows-Providers) and SMS providers [SMS providers](https://github.com/ConnectForLife/cfl-distribution/wiki/SMS-Settings).
+To read more on how to set up a provider, go to [Call Flows Providers](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Modules/Admin-Call-Flows.md#providers) and SMS providers [SMS providers](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Modules/Admin-SMS.md#sms-settings).
 
 [[/uploads/Notification-Configuration-6.png]]
 
