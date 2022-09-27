@@ -4,7 +4,7 @@
 
 * [Introduction](#introduction)
 * [Injected Services](#injected-services)
-* [Default Templates](#default-semplates)
+* [Default Templates](#default-templates)
 * [Custom Templates](#custom-templates)
 * [Delete Custom Templates](#delete-custom-templates)
 * [Save Notification Template](#save-notification-template)
