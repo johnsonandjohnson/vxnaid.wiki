@@ -1,4 +1,4 @@
-# Manage Notification Templates
+# Notification Templates
 
 ## Table of contents
 
