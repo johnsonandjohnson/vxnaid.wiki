@@ -1,5 +1,11 @@
 # Notifications
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Add Country](#add-country)
+* [Delete Country](#delete-country)
+
 ## Introduction
 
 The “Manage Notification Configuration” page allows you to configure call and SMS/Whatsapp providers and schedule the time window that the message should be sent to the patients for each country.
@@ -10,9 +16,9 @@ To access the “Manage Notification Configuration” page, you need to select t
 
 [[/uploads/Notification-Configuration-2.png]]
 
-## Add Country Configuration
+## Add Country
 
-To add a new Country to the “Notification Configuration”, click the “Add new country” button. 
+To add a new country to the “Notification Configuration”, click the “Add new country” button. 
 
 [[/uploads/Notification-Configuration-3.png]]
 
@@ -53,6 +59,6 @@ After providing all the changes, click the “Save” button at the bottom of th
 
 [[/uploads/Notification-Configuration-12.png]]
 
-## Delete Regimen
+## Delete Country
 
-To delete a regimen, select the "delete" icon on the chosen section.
+To delete a country, select the "delete" icon on the chosen section.
