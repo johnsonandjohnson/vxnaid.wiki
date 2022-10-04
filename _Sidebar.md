@@ -24,7 +24,7 @@
 <details>
 <summary>User Manual</summary>
 
-* [[Application workflow|UserMan-Application-Workflow]]
+* [[Application Workflow|UserMan-Application-Workflow]]
 * [[Login/Logout|UserMan-Login-Logout]]
 * [[Homepage|UserMan-Homepage]]
 * [[Identify Participant|UserMan-Identify-Participant]]
