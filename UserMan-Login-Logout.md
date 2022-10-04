@@ -16,8 +16,9 @@ If you press the cogwheel on the top right of the login screen you will be redir
 
 In this screen you will have multiple options:
 * Device ID: Here you can copy the device ID in case your technical support team needs this information for support purposes.
-* Re-run setup wizard: This will allow you to re-start the configuration of the tablet. NOTE: This option will be used by your system administrator. An admin password is required.
+* Re-run Setup Wizard: This will allow you to re-start the configuration of the tablet. NOTE: This option will be used by your system administrator. An admin password is required.
 * Sync Now: By pressing this button the tablet will synchronize with the server.
-* Share Logs: by selecting this option you will have the option to share error logs with your system administrator for support purposes.
+* Share Logs: By selecting this option you will have the option to share error logs with your system administrator for support purposes.
+* Clear Logs: By selecting this option the old logs will be cleared. Only use this option when requested by the system administrator.
 
 [[/uploads/LogInLogOut-4.png]]
