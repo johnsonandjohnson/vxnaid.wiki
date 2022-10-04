@@ -3,8 +3,8 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Add Country](#add-country)
-* [Delete Country](#delete-country)
+* [Add Country Notifications](#add-country-notifications)
+* [Delete Country Notifications](#delete-country-notifications)
 
 ## Introduction
 
@@ -16,7 +16,7 @@ To access the “Manage Notification Configuration” page, you need to select t
 
 [[/uploads/Notification-Configuration-2.png]]
 
-## Add Country
+## Add Country Notifications
 
 To add a new country to the “Notification Configuration”, click the “Add new country” button. 
 
@@ -59,6 +59,6 @@ After providing all the changes, click the “Save” button at the bottom of th
 
 [[/uploads/Notification-Configuration-12.png]]
 
-## Delete Country
+## Delete Country Notifications
 
 To delete a country, select the "delete" icon on the chosen section.
