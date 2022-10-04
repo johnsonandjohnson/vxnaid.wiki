@@ -17,7 +17,6 @@
     * [Iris Quality Threshold Score](#iris-quality-threshold-score)
     * [Address Hierarchy](#address-hierarchy)
 
-
 ## Introduction
 
 To access the “Manage Configuration” page, you need to select the “Configure Metadata” and click the “Manage Configuration” link in the “Vxnaid” section.
