@@ -8,6 +8,6 @@ Below those results it will show possible matches that were found for other site
 
 [[/uploads/MatchPart-2.png]]
 
-After selecting a matching participant, the selection becomes green and a button "Match selected participant" appears. Clicking the button will guide you to the page to register a visit.
+After selecting a matching participant, the selection becomes green and a button "Match selected participant" appears. Clicking the button will guide you to the page to register a visit for the selected participant.
 
 [[/uploads/MatchPart-3.png]]
