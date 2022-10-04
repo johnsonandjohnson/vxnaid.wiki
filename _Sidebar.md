@@ -5,7 +5,7 @@
 
 * [[Architecture|Architecture]]
 * [[Install Iris Scan System|Install-Iris-Scan-System]]
-* [[Install Backend OpenMRS system|Install-Backend-OpenMRS-System]]
+* [[Install Backend OpenMRS System|Install-Backend-OpenMRS-System]]
 * [[Install Android Tablet Application|Install-Android-Tablet-Application]]
 </details>
 
@@ -27,12 +27,12 @@
 * [[Application workflow|UserMan-Application-Workflow]]
 * [[Login/Logout|UserMan-Login-Logout]]
 * [[Homepage|UserMan-Homepage]]
-* [[Identify participant|UserMan-Identify-Participant]]
-* [[Match participant|UserMan-Match-Participant]]
-* [[Register participant|UserMan-Register-Participant]]
-* [[Record visit purpose|UserMan-Record_Visit-Purpose]]
+* [[Identify Participant|UserMan-Identify-Participant]]
+* [[Match Participant|UserMan-Match-Participant]]
+* [[Register Participant|UserMan-Register-Participant]]
+* [[Record Visit Purpose|UserMan-Record_Visit-Purpose]]
 * [[Offline Functionality|Offline-Functionality]]
-* [[Report issues|UserMan-Report-Issues]]
+* [[Report Issues|UserMan-Report-Issues]]
 </details>
 
 <details>
