@@ -1,7 +1,7 @@
 [Home](./Home)
 
 <details>
-<summary>Setup</summary>
+<summary>Developer Guide</summary>
 
 * [[Architecture|Architecture]]
 * [[Install Iris Scan System|Install-Iris-Scan-System]]
@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary>Configuration</summary>
+<summary>Admin Guide</summary>
 
 * [[Main Configuration|Configuration-Page]]
 * [[Regimens|Regimens]]
@@ -22,7 +22,7 @@
 </details>
 
 <details>
-<summary>User Manual</summary>
+<summary>User Guide</summary>
 
 * [[Application Workflow|UserMan-Application-Workflow]]
 * [[Login/Logout|UserMan-Login-Logout]]
