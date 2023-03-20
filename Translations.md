@@ -93,7 +93,7 @@ In order to save the translation overview, click “Save” at the bottom of the
 
 ### Cancel Changes
 
-To leave the page without saving changes, click “Return” at the bottom of the page and select “Yes” on the “Warning” popup.
+To leave the page without saving changes, click “Return” at the bottom of the page and select “Yes” on the “Warning” pop-up.
 
 [[/uploads/Translations-15.png]]
 
