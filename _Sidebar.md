@@ -41,4 +41,5 @@
 * [[Roadmap|Vxnaid_roadmap]]
 * [[Governance|Vxnaid_Governance_Board]]
 * [[FAQ|FAQ]]
+* [[Software Terms of Use|Software-Terms-Of-Use]]
 </details>
