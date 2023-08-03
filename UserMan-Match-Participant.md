@@ -34,7 +34,7 @@ If in addition to an iris scan other identification methods have been used i.e. 
 
 ### Matching with other sites
 
-The admin can configured the application to also search in other sites then yours. In that case those sites will also be synchronized with your data and the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants are only informational and cannot be selected.
+The admin can configure the application to also allow matching searches in other sites than just yours. In this case, other sites data will also be synchronized together with your site’s data and the same matching mechanism as described above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants are only informational and cannot be selected.
 
 ### Online / Offline
 
