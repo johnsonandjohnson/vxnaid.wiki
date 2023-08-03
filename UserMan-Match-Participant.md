@@ -30,7 +30,7 @@ If an ID was provided as well and there is also a match on ID, this will always 
 
 If only an iris scan has been provided or if  no other options have a match, then the results will be sorted based on the iris score (highest on top).
 
-If the ID or the mobil phone number have a match, no matching results will be shown that only have an iris match.
+If in addition to an iris scan other identification methods have been used i.e. providing an ID number or a mobile phone number, corresponding matches will only be displayed for the records having an iris scan as well as another ID method. No results will be shown for records with only iris scan data.
 
 ### Matching with other sites
 
