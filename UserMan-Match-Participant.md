@@ -1,13 +1,48 @@
 # Match Participant
 
-When you skipped all identification options, you will get the notification that you need to enter at least one of the identification criteria. After closing the message box, you will go back to the homepage to restart the identification process. If you used at least 1 identification option, you will get a list of matching results. The list will show all matching results for the selected site location with all needed details to identify the participant.
+## Matching mechanism
+
+### Basics
+
+Three options are present to match a participant:
+* ID
+* Mobile phone number
+* Iris scan
+
+All three can be configured and set to mandatory or not. At least one option needs to be configured by the admin.
+When you skip all identification options, you will get the notification that you need to enter at least one of the identification criteria. After closing the message box, you will go back to the homepage to restart the identification process. 
 
 <img src= "/wiki/uploads/MatchPart-1.png" alt="drawing" width="300"/>
 
-Below those results it will show possible matches that were found for other site locations (if synchronization has been set up at country level). For this latter group of participants only the ID and site location is shown, and they cannot be selected. Besides this list, you have the option to create a new participant by clicking on the button “New Participant”.
+### Matching order
 
-[[/uploads/MatchPart-2.png]]
+#### ID
 
-After selecting a matching participant, the selection becomes green and a button "Match selected participant" appears. Clicking the button will guide you to the page to register a visit for the selected participant.
+If only an ID has been provided and a match has been found, then this match will always be shown at the top of the list. There can always be only one match on ID as this is unique.
+
+#### Mobile phone number
+
+If only a mobile phone number has been provided and one or multiple matches have been found, then all these matches will be shown in random order.
+If an iris scan was provided as well, then the results will be sorted based on the iris score (highest on top).
+If an ID was provided as well and there is also a match on ID, this will always be shown at the top of the list.
+
+#### Iris scan
+
+If only an iris scan has been provided or if  no other options have a match, then the results will be sorted based on the iris score (highest on top).
+
+If the ID or the mobil phone number have a match, no matching results will be shown that only have an iris match.
+
+### Matching with other sites
+
+The admin can configured the application to also search in other sites then yours. In that case those sites will also be synchronized with your data and the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants are only informational and cannot be selected.
+
+### Online / Offline
+
+The matching mechanism will always first be performed on the offline database. When no match is found and you're working online, then the online database is checked as well.
+
+## Selecting participant
+
+If you don't find your participant in the list, choose to create a new participant by clicking on the button “New Participant”.
+If you do find your participant, then make the selection. It becomes green and a button "Match selected participant" appears. Clicking this button will guide you to the page to register a visit for the selected participant.
 
 [[/uploads/MatchPart-3.png]]
