@@ -34,7 +34,7 @@ If an iris scan has been provided, while no other options have a match, then the
 
 ### Matching with other sites
 
-If the admin has configured the application to also search in other sites then yours, the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants cannot be selected, but are only informational.
+If the admin has configured the application to also search in other sites then yours, the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants are only informational and cannot be selected.
 
 ### Online / Offline
 
