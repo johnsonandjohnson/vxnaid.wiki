@@ -32,16 +32,17 @@ If the ID or the phone number have a match, no matching results will be shown th
 
 If an iris scan has been provided, while no other options have a match, then the results will be sorted based on the iris score (highest on top).
 
-## Online / Offline
+### Matching with other sites
+
+If the admin has configured the application to also search in other sites then yours, the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants cannot be selected.
+
+### Online / Offline
 
 The matching mechanism will always first be performed on the offline database. When no match is found and you're working online, then the online database is checked as well.
 
-## Matching with other sites
+## Selecting participant
 
-If the admin has configured the application to also search in other sites then yours, the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants cannot be selected. Below this list, you have the option to create a new participant by clicking on the button “New Participant”.
-
-[[/uploads/MatchPart-2.png]]
-
-After selecting a matching participant, the selection becomes green and a button "Match selected participant" appears. Clicking the button will guide you to the page to register a visit for the selected participant.
+If you don't find your participant in the list, choose to create a new participant by clicking on the button “New Participant”.
+If you do find your participant you can select him/her. The selection becomes green and a button "Match selected participant" appears. Clicking the button will guide you to the page to register a visit for the selected participant.
 
 [[/uploads/MatchPart-3.png]]
