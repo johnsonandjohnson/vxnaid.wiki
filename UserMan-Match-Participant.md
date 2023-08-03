@@ -12,7 +12,7 @@ Three options are present to match a participant:
 All three can be configured and set to mandatory or not. At least one option needs to be configured by the admin.
 When you skip all identification options, you will get the notification that you need to enter at least one of the identification criteria. After closing the message box, you will go back to the homepage to restart the identification process. 
 
-<img src= "/uploads/MatchPart-1.png" alt="drawing" width="300"/>
+<img src= "/wiki/uploads/MatchPart-1.png" alt="drawing" width="300"/>
 
 ### Matching order
 
