@@ -6,7 +6,7 @@
 
 Three options are present to match a participant:
 * ID
-* Phone number
+* Mobile phone number
 * Iris scan
 
 All three can be configured and set to mandatory or not. At least one option needs to be configured by the admin.
@@ -20,21 +20,21 @@ When you skip all identification options, you will get the notification that you
 
 If only an ID has been provided and a match has been found, then this match will always be shown at the top of the list. There can always be only one match on ID as this is unique.
 
-#### Phone number
+#### Mobile phone number
 
-If only a phone number has been provided and one or multiple matches have been found, then all these matches will be shown in random order.
+If only a mobile phone number has been provided and one or multiple matches have been found, then all these matches will be shown in random order.
 If an iris scan was provided as well, then the results will be sorted based on the iris score (highest on top).
 If an ID was provided as well and there is also a match on ID, this will always be shown at the top of the list.
 
 #### Iris scan
 
-If the ID or the phone number have a match, no matching results will be shown that only have an iris match.
+If only an iris scan has been provided or if  no other options have a match, then the results will be sorted based on the iris score (highest on top).
 
-If an iris scan has been provided, while no other options have a match, then the results will be sorted based on the iris score (highest on top).
+If the ID or the mobil phone number have a match, no matching results will be shown that only have an iris match.
 
 ### Matching with other sites
 
-If the admin has configured the application to also search in other sites then yours, the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants are only informational and cannot be selected.
+The admin can configured the application to also search in other sites then yours. In that case those sites will also be synchronized with your data and the same matching mechanism as above will be used to match participants in other sites. These results will be shown below the matches of your current site and only the ID and site location will be shown. These participants are only informational and cannot be selected.
 
 ### Online / Offline
 
