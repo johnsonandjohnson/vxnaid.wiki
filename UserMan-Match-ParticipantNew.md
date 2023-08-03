@@ -43,6 +43,6 @@ The matching mechanism will always first be performed on the offline database. W
 ## Selecting participant
 
 If you don't find your participant in the list, choose to create a new participant by clicking on the button “New Participant”.
-If you do find your participant you can select him/her. The selection becomes green and a button "Match selected participant" appears. Clicking the button will guide you to the page to register a visit for the selected participant.
+If you do find your participant, then make the selection. It becomes green and a button "Match selected participant" appears. Clicking this button will guide you to the page to register a visit for the selected participant.
 
 [[/uploads/MatchPart-3.png]]
