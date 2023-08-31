@@ -7,6 +7,7 @@
 * [[Install Iris Scan System|Install-Iris-Scan-System]]
 * [[Install Backend OpenMRS System|Install-Backend-OpenMRS-System]]
 * [[Install Android Tablet Application|Install-Android-Tablet-Application]]
+* [[System Maintenance|System-maintenance]]
 </details>
 
 <details>
