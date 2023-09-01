@@ -4,6 +4,7 @@
 
 * [[What to do if peer to peer transfer is not working?|What-to-do-if-peer-to-peer-transfer-is-not-working]]
 * [[What to do if the server is down during setup?|What-to-do-if-the-server-is-down-during-setup]]
+* [[Newly added Location doesn't apper in Vxnaid application.|Newly-added-Location-doesnt-apper-in-Vxnaid-application]]
 
 ## Operator
 
